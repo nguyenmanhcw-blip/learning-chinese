@@ -1,0 +1,537 @@
+{
+    "lesson": 7,
+    "title": "你几点开始工作? - Mấy giờ bạn bắt đầu làm việc?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "点",
+            "pinyin": "diǎn",
+            "vietnamese_display": "Giờ",
+            "accepted_keywords": [
+                "giờ",
+                "tiếng giờ"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "半",
+            "pinyin": "bàn",
+            "vietnamese_display": "Rưỡi, nửa",
+            "accepted_keywords": [
+                "rưỡi",
+                "nửa",
+                "30 phút"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "一刻",
+            "pinyin": "yíkè",
+            "vietnamese_display": "15 phút, một khắc",
+            "accepted_keywords": [
+                "15 phút",
+                "một khắc",
+                "khắc"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "差",
+            "pinyin": "chà",
+            "vietnamese_display": "Kém, thiếu",
+            "accepted_keywords": [
+                "kém",
+                "thiếu"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "每天",
+            "pinyin": "měitiān",
+            "vietnamese_display": "Hàng ngày, mỗi ngày",
+            "accepted_keywords": [
+                "hàng ngày",
+                "mỗi ngày",
+                "thường ngày"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "开始",
+            "pinyin": "kāishǐ",
+            "vietnamese_display": "Bắt đầu",
+            "accepted_keywords": [
+                "bắt đầu",
+                "khởi đầu"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "上班",
+            "pinyin": "shàngbān",
+            "vietnamese_display": "Vào ca, đi làm",
+            "accepted_keywords": [
+                "đi làm",
+                "vào ca",
+                "lên ca",
+                "làm việc"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "下班",
+            "pinyin": "xiàbān",
+            "vietnamese_display": "Tan ca, tan làm",
+            "accepted_keywords": [
+                "tan ca",
+                "tan làm",
+                "xuống ca",
+                "về"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "小时",
+            "pinyin": "xiǎoshí",
+            "vietnamese_display": "Tiếng đồng hồ, giờ đồng hồ (Lượng từ khoảng thời gian)",
+            "accepted_keywords": [
+                "tiếng",
+                "giờ",
+                "tiếng đồng hồ",
+                "giờ đồng hồ"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "休息",
+            "pinyin": "xiūxi",
+            "vietnamese_display": "Nghỉ ngơi, nghỉ",
+            "accepted_keywords": [
+                "nghỉ ngơi",
+                "nghỉ"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "周末",
+            "pinyin": "zhōumò",
+            "vietnamese_display": "Cuối tuần",
+            "accepted_keywords": [
+                "cuối tuần"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "常",
+            "pinyin": "cháng",
+            "vietnamese_display": "Thường, thường xuyên",
+            "accepted_keywords": [
+                "thường",
+                "thường xuyên",
+                "hay"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "或者",
+            "pinyin": "huòzhě",
+            "vietnamese_display": "Hoặc, hoặc là (Dùng trong câu khẳng định)",
+            "accepted_keywords": [
+                "hoặc",
+                "hoặc là"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "多长时间",
+            "pinyin": "duōcháng shíjiān",
+            "vietnamese_display": "Bao lâu, thời gian bao lâu",
+            "accepted_keywords": [
+                "bao lâu",
+                "thời gian bao lâu",
+                "mấy tiếng"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "多久",
+            "pinyin": "duōjiǔ",
+            "vietnamese_display": "Bao lâu",
+            "accepted_keywords": [
+                "bao lâu",
+                "bao lâu rồi"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "起床",
+            "pinyin": "qǐchuáng",
+            "vietnamese_display": "Thức dậy, ngủ dậy, rời giường",
+            "accepted_keywords": [
+                "thức dậy",
+                "ngủ dậy",
+                "dậy"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "睡觉",
+            "pinyin": "shuìjiào",
+            "vietnamese_display": "Đi ngủ, ngủ",
+            "accepted_keywords": [
+                "đi ngủ",
+                "ngủ"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "早上",
+            "pinyin": "zǎoshang",
+            "vietnamese_display": "Buổi sáng sớm",
+            "accepted_keywords": [
+                "buổi sáng",
+                "sáng sớm",
+                "sáng"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ",
+            "vietnamese_display": "Buổi sáng (Từ 8h đến trước 12h)",
+            "accepted_keywords": [
+                "buổi sáng",
+                "sáng"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "中午",
+            "pinyin": "zhōngwǔ",
+            "vietnamese_display": "Buổi trưa",
+            "accepted_keywords": [
+                "buổi trưa",
+                "trưa"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ",
+            "vietnamese_display": "Buổi chiều",
+            "accepted_keywords": [
+                "buổi chiều",
+                "chiều"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang",
+            "vietnamese_display": "Buổi tối",
+            "accepted_keywords": [
+                "buổi tối",
+                "tối"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "平时",
+            "pinyin": "píngshí",
+            "vietnamese_display": "Ngày thường, bình thường, lúc thường",
+            "accepted_keywords": [
+                "ngày thường",
+                "bình thường",
+                "ngày thường đi làm"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "白班",
+            "pinyin": "báibān",
+            "vietnamese_display": "Ca ngày, ca bạch",
+            "accepted_keywords": [
+                "ca ngày",
+                "làm ngày"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "夜班",
+            "pinyin": "yèbān",
+            "vietnamese_display": "Ca đêm",
+            "accepted_keywords": [
+                "ca đêm",
+                "làm đêm"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "倒班",
+            "pinyin": "dǎobān",
+            "vietnamese_display": "Đổi ca, chuyển ca, xoay ca",
+            "accepted_keywords": [
+                "đổi ca",
+                "chuyển ca",
+                "xoay ca",
+                "đảo ca"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "人事部",
+            "pinyin": "rénshìbù",
+            "vietnamese_display": "Bộ phận nhân sự, phòng nhân sự",
+            "accepted_keywords": [
+                "bộ phận nhân sự",
+                "phòng nhân sự",
+                "nhân sự"
+            ]
+        },
+        {
+            "id": 28,
+            "hanzi": "锻炼身体",
+            "pinyin": "duànliàn shēntǐ",
+            "vietnamese_display": "Tập thể dục, rèn luyện thân thể",
+            "accepted_keywords": [
+                "tập thể dục",
+                "rèn luyện thân thể",
+                "thể dục",
+                "rèn luyện cơ thể"
+            ]
+        },
+        {
+            "id": 29,
+            "hanzi": "打扫房间",
+            "pinyin": "dǎsǎo fángjiān",
+            "vietnamese_display": "Dọn dẹp phòng",
+            "accepted_keywords": [
+                "dọn dẹp phòng",
+                "quét dọn phòng",
+                "dọn phòng"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Hàng ngày bạn mấy giờ bắt đầu làm việc?",
+            "hanzi": "你每天几点开始工作？",
+            "pinyin_hint": "Nǐ měitiān jǐdiǎn kāishǐ gōngzuò?"
+        },
+        {
+            "id": 2,
+            "vietnamese": "Ngày thường tôi 9 giờ sáng đi làm, 6 giờ chiều tan làm.",
+            "hanzi": "平时早上九点上班，下午六点下班。",
+            "pinyin_hint": "Píngshí zǎoshang jiǔ diǎn shàngbān, xiàwǔ liù diǎn xiàbān."
+        },
+        {
+            "id": 3,
+            "vietnamese": "Một ngày bạn làm việc mấy tiếng?",
+            "hanzi": "那你每天工作几个小时？",
+            "pinyin_hint": "Nà nǐ měitiān gōngzuò jǐ gè xiǎoshí?"
+        },
+        {
+            "id": 4,
+            "vietnamese": "Làm việc 8 tiếng, buổi trưa nghỉ ngơi một tiếng.",
+            "hanzi": "工作八个小时，中午休息一个小时。",
+            "pinyin_hint": "Gōngzuò bā gè xiǎoshí, zhōngwǔ xiūxi yí gè xiǎoshí."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Cuối tuần là thời gian tôi nghỉ ngơi, tôi thường đi chơi cùng gia đình hoặc bạn bè.",
+            "hanzi": "周末是我休息的时间，我常跟家人或朋友出去玩。",
+            "pinyin_hint": "Zhōumò shì wǒ xiūxi de shíjiān, wǒ cháng gēn jiārén huò péngyou chūqu wán."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Cuối tuần tôi thường ở nhà xem sách hoặc xem tivi.",
+            "hanzi": "我周末常在家看书或者看电视。",
+            "pinyin_hint": "Wǒ zhōumò cháng zài jiā kànshū huòzhě kàn diànshì."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Bây giờ là mấy giờ? - Bây giờ là 7 giờ rưỡi.",
+            "hanzi": "现在几点？- 现在七点半了。",
+            "pinyin_hint": "Xiànzài jǐdiǎn? - Xiànzài qīdiǎn bàn le."
+        },
+        {
+            "id": 8,
+            "vietnamese": "Bạn đã làm việc ở công ty này bao lâu rồi?",
+            "hanzi": " vision 你在这家公司工作多长时间了？",
+            "pinyin_hint": "Nǐ zài zhè jiā gōngsī gōngzuò duōcháng shíjiān le?"
+        },
+        {
+            "id": 9,
+            "vietnamese": "Công ty của bạn có ca ngày và ca đêm không? Bao lâu đổi ca một lần?",
+            "hanzi": "你的公司有白班和夜班吗？多久倒班一次？",
+            "pinyin_hint": "Nǐ de gōngsī yǒu báibān hé yèbān ma? Duōjiǔ dǎobān yí cì?"
+        },
+        {
+            "id": 10,
+            "vietnamese": "Tôi làm việc tại bộ phận nhân sự của một công ty trong khu công nghiệp.",
+            "hanzi": "我在工业区里一家公司的人事部工作。",
+            "pinyin_hint": "Wǒ zài gōngyèqū lǐ yìjiā gōngsī de rénshìbù gōngzuò."
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 7",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây biểu thị thời lượng 'Tiếng đồng hồ / Giờ đồng hồ'?",
+            "options": [
+                "点",
+                "分钟",
+                "小时",
+                "刻"
+            ],
+            "correct_answer": "小时"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ '常' (cháng) là gì?",
+            "options": [
+                "Cũng",
+                "Rất",
+                "Thường, thường xuyên",
+                "Bắt đầu"
+            ],
+            "correct_answer": "Thường, thường xuyên"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Giờ kém trong tiếng Trung sử dụng chữ Hán nào để biểu đạt?",
+            "options": [
+                "半",
+                "差",
+                "刻",
+                "点"
+            ],
+            "correct_answer": "差"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ chỉ hành động 'Đổi ca / Xoay ca' trong nhà máy sản xuất là gì?",
+            "options": [
+                "上班",
+                "下班",
+                "倒班",
+                "休息"
+            ],
+            "correct_answer": "倒班"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ '星期四' (xīngqīsì) có nghĩa là thứ mấy trong tuần?",
+            "options": [
+                "Thứ ba",
+                "Thứ tư",
+                "Thứ năm",
+                "Thứ sáu"
+            ],
+            "correct_answer": "Thứ năm"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Cách biểu đạt thời gian nào chính xác cho mốc: '8 giờ 15 phút sáng'?",
+            "options": [
+                "早上八点一刻",
+                "八点一刻早上",
+                "上午八点半",
+                "早上八点十分"
+            ],
+            "correct_answer": "早上八点一刻"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Điền liên từ thích hợp vào câu khẳng định lựa chọn: '我周末常在家看书________看电视。'",
+            "options": [
+                "吗",
+                "或者",
+                "还是",
+                "的"
+            ],
+            "correct_answer": "或者"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc hỏi khoảng thời gian thực hiện hành động: 'Động từ + ________?'",
+            "options": [
+                "几点",
+                "什么",
+                "多长时间",
+                "多少"
+            ],
+            "correct_answer": "多长时间"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Mốc giờ '差五分七点' (Chà wǔ fēn qī diǎn) tương ứng với giờ điện tử nào dưới đây?",
+            "options": [
+                "07:05",
+                "06:55",
+                "07:55",
+                "05:07"
+            ],
+            "correct_answer": "06:55"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Phòng ban phụ trách tuyển dụng, tính công lương '人事部' dịch sang tiếng Việt là gì?",
+            "options": [
+                "Bộ phận sản xuất",
+                "Bộ phận chất lượng",
+                "Bộ phận nhân sự",
+                "Bộ phận nhà kho"
+            ],
+            "correct_answer": "Bộ phận nhân sự"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '十二点 / 吃饭 / 我每天 / 中午 / 半'",
+            "pinyin_hint": "Wǒ měitiān zhōngwǔ shí'èr diǎn bàn chīfàn.",
+            "correct_answer": "我每天中午十二点半吃饭"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Bây giờ là mấy giờ?'",
+            "pinyin_hint": "Xiànzài jǐ diǎn?",
+            "correct_answer": "现在几点"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi làm việc 8 tiếng một ngày.'",
+            "pinyin_hint": "Wǒ měitiān gōngzuò bā gè xiǎoshí.",
+            "correct_answer": "我每天工作八个小时"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '一刻 / 十一点 / 睡觉 / 他每天 / 晚上'",
+            "pinyin_hint": "Tā měitiān wǎnshang shíyī diǎn yíkè shuìjiào.",
+            "correct_answer": "他每天晚上十一点一刻睡觉"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '从你家到公司要多长时间？'",
+            "pinyin_hint": "Cóng nǐ jiā dào gōngsī yào duōcháng shíjiān?",
+            "correct_answer": "Từ nhà bạn đến công ty mất bao lâu"
+        }
+    ]
+}

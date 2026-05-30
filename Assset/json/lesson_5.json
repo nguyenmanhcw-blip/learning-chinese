@@ -1,0 +1,602 @@
+{
+    "lesson": 5,
+    "title": "你最近在哪里工作? - Dạo này bạn làm việc ở đâu?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "在",
+            "pinyin": "zài",
+            "vietnamese_display": "Ở (Giới từ chỉ nơi chốn)",
+            "accepted_keywords": [
+                "ở",
+                "tại"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "工作",
+            "pinyin": "gōngzuò",
+            "vietnamese_display": "Làm việc, công việc",
+            "accepted_keywords": [
+                "làm việc",
+                "công việc",
+                "việc",
+                "làm"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "最近",
+            "pinyin": "zuìjìn",
+            "vietnamese_display": "Dạo này, gần đây",
+            "accepted_keywords": [
+                "dạo này",
+                "gần đây",
+                "vừa qua"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "哪里",
+            "pinyin": "nǎli",
+            "vietnamese_display": "Đâu, ở đâu, chỗ nào",
+            "accepted_keywords": [
+                "đâu",
+                "ở đâu",
+                "chỗ nào",
+                "nơi nào"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "哪儿",
+            "pinyin": "nǎr",
+            "vietnamese_display": "Đâu, ở đâu (Biến điệu cuốn lưỡi phía Bắc)",
+            "accepted_keywords": [
+                "đâu",
+                "ở đâu",
+                "chỗ nào"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "这儿",
+            "pinyin": "zhèr",
+            "vietnamese_display": "Chỗ này, ở đây",
+            "accepted_keywords": [
+                "chỗ này",
+                "ở đây",
+                "đây"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "那儿",
+            "pinyin": "nàr",
+            "vietnamese_display": "Chỗ kia, ở đó",
+            "accepted_keywords": [
+                "chỗ kia",
+                "ở đó",
+                "kia",
+                "đó"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "工业区",
+            "pinyin": "gōngyèqū",
+            "vietnamese_display": "Khu công nghiệp",
+            "accepted_keywords": [
+                "khu công nghiệp",
+                "kcn"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "里",
+            "pinyin": "lǐ",
+            "vietnamese_display": "Trong, bên trong",
+            "accepted_keywords": [
+                "trong",
+                "bên trong",
+                "trong lòng"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "大学",
+            "pinyin": "dàxué",
+            "vietnamese_display": "Đại học, trường đại học",
+            "accepted_keywords": [
+                "đại học",
+                "trường đại học"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "外语大学",
+            "pinyin": "Wàiyǔ dàxué",
+            "vietnamese_display": "Đại học Ngoại ngữ",
+            "accepted_keywords": [
+                "đại học ngoại ngữ",
+                "đh ngoại ngữ"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "专业",
+            "pinyin": "zhuānyè",
+            "vietnamese_display": "Chuyên ngành, ngành học",
+            "accepted_keywords": [
+                "chuyên ngành",
+                "ngành học",
+                "ngành"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "忙",
+            "pinyin": "máng",
+            "vietnamese_display": "Bận, bận rộn",
+            "accepted_keywords": [
+                "bận",
+                "bận rộn"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "太",
+            "pinyin": "tài",
+            "vietnamese_display": "Quá, lắm (Phó từ mức độ)",
+            "accepted_keywords": [
+                "quá",
+                "lắm"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "不太",
+            "pinyin": "bú tài",
+            "vietnamese_display": "Không... lắm",
+            "accepted_keywords": [
+                "không lắm",
+                "không quá"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "办公室",
+            "pinyin": "bàngōngshì",
+            "vietnamese_display": "Văn phòng, phòng làm việc",
+            "accepted_keywords": [
+                "văn phòng",
+                "phòng làm việc",
+                "phòng hành chính"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "生产楼",
+            "pinyin": "shēngchǎnlóu",
+            "vietnamese_display": "Tòa nhà sản xuất",
+            "accepted_keywords": [
+                "tòa nhà sản xuất",
+                "nhà sản xuất",
+                "khu sản xuất"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "宿舍",
+            "pinyin": "sùshè",
+            "vietnamese_display": "Ký túc xá",
+            "accepted_keywords": [
+                "ký túc xá",
+                "ktx",
+                "nhà tập thể"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "车棚",
+            "pinyin": "chēpéng",
+            "vietnamese_display": "Nhà xe, lán để xe",
+            "accepted_keywords": [
+                "nhà xe",
+                "lán để xe",
+                "bãi đỗ xe"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "食堂",
+            "pinyin": "shítáng",
+            "vietnamese_display": "Nhà ăn, căng tin",
+            "accepted_keywords": [
+                "nhà ăn",
+                "căng tin",
+                "bếp ăn"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "卫生间",
+            "pinyin": "wèishēngjiān",
+            "vietnamese_display": "Nhà vệ sinh, wc",
+            "accepted_keywords": [
+                "nhà vệ sinh",
+                "wc",
+                "phòng vệ sinh"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "厂房",
+            "pinyin": "chǎngfáng",
+            "vietnamese_display": "Nhà xưởng, xưởng sản xuất",
+            "accepted_keywords": [
+                "nhà xưởng",
+                "xưởng",
+                "xưởng sản xuất"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "仓库",
+            "pinyin": "cāngkù",
+            "vietnamese_display": "Kho, nhà kho",
+            "accepted_keywords": [
+                "kho",
+                "nhà kho",
+                "kho bãi"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "学校",
+            "pinyin": "xuéxiào",
+            "vietnamese_display": "Trường học, trường",
+            "accepted_keywords": [
+                "trường học",
+                "trường"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "vietnamese_display": "Nhà, gia đình",
+            "accepted_keywords": [
+                "nhà",
+                "gia đình"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "新同事",
+            "pinyin": "xīn tóngshì",
+            "vietnamese_display": "Đồng nghiệp mới",
+            "accepted_keywords": [
+                "đồng nghiệp mới",
+                "bạn đồng nghiệp mới"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi",
+            "vietnamese_display": "Cái bàn",
+            "accepted_keywords": [
+                "bàn",
+                "cái bàn"
+            ]
+        },
+        {
+            "id": 28,
+            "hanzi": "上",
+            "pinyin": "shàng",
+            "vietnamese_display": "Trên, bên trên",
+            "accepted_keywords": [
+                "trên",
+                "bên trên"
+            ]
+        },
+        {
+            "id": 29,
+            "hanzi": "下",
+            "pinyin": "xià",
+            "vietnamese_display": "Dưới, bên dưới",
+            "accepted_keywords": [
+                "dưới",
+                "bên dưới"
+            ]
+        },
+        {
+            "id": 30,
+            "hanzi": "前",
+            "pinyin": "qián",
+            "vietnamese_display": "Trước, phía trước",
+            "accepted_keywords": [
+                "trước",
+                "phía trước",
+                "đằng trước"
+            ]
+        },
+        {
+            "id": 31,
+            "hanzi": "后",
+            "pinyin": "hòu",
+            "vietnamese_display": "Sau, phía sau",
+            "accepted_keywords": [
+                "sau",
+                "phía sau",
+                "đằng sau"
+            ]
+        },
+        {
+            "id": 32,
+            "hanzi": "左",
+            "pinyin": "zuǒ",
+            "vietnamese_display": "Trái, bên trái",
+            "accepted_keywords": [
+                "trái",
+                "bên trái",
+                "vế trái"
+            ]
+        },
+        {
+            "id": 33,
+            "hanzi": "右",
+            "pinyin": "yòu",
+            "vietnamese_display": "Phải, bên phải",
+            "accepted_keywords": [
+                "phải",
+                "bên phải",
+                "vế phải"
+            ]
+        },
+        {
+            "id": 34,
+            "hanzi": "旁边",
+            "pinyin": "pángbiān",
+            "vietnamese_display": "Bên cạnh, kế bên",
+            "accepted_keywords": [
+                "bên cạnh",
+                "kế bên",
+                "sát bên"
+            ]
+        },
+        {
+            "id": 35,
+            "hanzi": "对面",
+            "pinyin": "duìmiàn",
+            "vietnamese_display": "Đối diện",
+            "accepted_keywords": [
+                "đối diện",
+                "ngược diện"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Đã lâu không gặp, dạo này bạn vẫn khỏe chứ?",
+            "hanzi": "好久不见，最近还好吧？",
+            "pinyin_hint": "Hǎojiǔ bújiàn, zuìjìn hái hǎo ba?"
+        },
+        {
+            "id": 2,
+            "vietnamese": "Tôi rất khỏe. Dạo này bạn làm việc ở đâu?",
+            "hanzi": "我很好. 你最近在哪里工作？",
+            "pinyin_hint": "Wǒ hěn hǎo. Nǐ zuìjìn zài nǎli gōngzuò?"
+        },
+        {
+            "id": 3,
+            "vietnamese": "Tôi làm việc ở một công ty trong khu công nghiệp.",
+            "hanzi": "我在工业区里的一个公司工作。",
+            "pinyin_hint": "Wǒ zài gōngyèqū lǐ de yí gè gōngsī gōngzuò."
+        },
+        {
+            "id": 4,
+            "vietnamese": "Tôi học tiếng Trung ở trường Đại học Ngoại ngữ.",
+            "hanzi": "我在外语大学学习中文。",
+            "pinyin_hint": "Wǒ zài Wàiyǔ dàxué xuéxí Zhōngwén."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Dạo này công việc của bạn có bận không? - Dạo này tôi công việc không bận lắm.",
+            "hanzi": "你最近工作忙吗？- 我最近工作不太忙。",
+            "pinyin_hint": "Nǐ zuìjìn gōngzuò máng ma? - Wǒ zuìjìn gōngzuò bú tài máng."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Điện thoại của tôi ở trên bàn.",
+            "hanzi": "我的手机在桌子上。",
+            "pinyin_hint": "Wǒ de shǒujī zài zhuōzi shàng."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Nhà ăn ở phía trên, siêu thị ở phía trước.",
+            "hanzi": "食堂在上面，超市在前面。",
+            "pinyin_hint": "Shítáng zài shàngmian, chāoshì zài qiánmian."
+        },
+        {
+            "id": 8,
+            "vietnamese": "Xin hỏi ngân hàng ở đâu? Ngân hàng ở đối diện siêu thị.",
+            "hanzi": "请问银行在哪里？银行在超市对面。",
+            "pinyin_hint": "Qǐngwèn yínháng zài nǎli? Yínháng zài chāoshì duìmiàn."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Đây có phải là đồng nghiệp mới của bạn không?",
+            "hanzi": "这是你的新同事吗？",
+            "pinyin_hint": "Zhè shì nǐ de xīn tóngshì ma?"
+        },
+        {
+            "id": 10,
+            "vietnamese": "Tôi sống ở tầng 3 của tòa nhà ký túc xá.",
+            "hanzi": "我住在宿舍楼的三楼。",
+            "pinyin_hint": "Wǒ zhù zài sùshèlóu de sān lóu."
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 5",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Khu công nghiệp'?",
+            "options": [
+                "办公楼",
+                "工业区",
+                "宿舍",
+                "厂房"
+            ],
+            "correct_answer": "工业区"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phương vị từ '旁边' (pángbiān) là gì?",
+            "options": [
+                "Bên trên",
+                "Bên dưới",
+                "Bên cạnh",
+                "Đối diện"
+            ],
+            "correct_answer": "Bên cạnh"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Từ '卫生间' (nhà vệ sinh) có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "wèishēngjiān",
+                "wèishēnjiān",
+                "wèisēngjiān",
+                "wèishēngjiān"
+            ],
+            "correct_answer": "wèishēngjiān"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Phương vị từ nào biểu thị vị trí 'Phía sau'?",
+            "options": [
+                "前",
+                "后",
+                "左",
+                "右"
+            ],
+            "correct_answer": "后"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ nào mang ý nghĩa là 'Nhà ăn / Căng tin' trong nhà máy?",
+            "options": [
+                "仓库",
+                "车棚",
+                "厂房",
+                "食堂"
+            ],
+            "correct_answer": "食堂"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc ngữ pháp định vị nơi chốn: 'Chủ ngữ + ________ + Địa điểm + Động từ'",
+            "options": [
+                "是",
+                "的",
+                "在",
+                "吗"
+            ],
+            "correct_answer": "在"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Khi phương vị từ làm trung tâm ngữ kết hợp với danh từ, vị trí nào đúng quy tắc tiếng Trung: 'Bên cạnh trường học'?",
+            "options": [
+                "旁边学校",
+                "学校的旁边",
+                "学校旁边的",
+                "旁边学校的"
+            ],
+            "correct_answer": "学校的旁边"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Chọn phó từ thích hợp điền vào câu phủ định mức độ nhẹ: 'Dạo này tôi không bận lắm' -> '我最近工作________忙。'",
+            "options": [
+                "不太",
+                "太",
+                "不",
+                "很"
+            ],
+            "correct_answer": "不太"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Tìm từ nghi vấn địa điểm thích hợp điền vào câu: '你最近在________工作？'",
+            "options": [
+                "什么",
+                "多少",
+                "哪里",
+                "几"
+            ],
+            "correct_answer": "哪里"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '好久不见' (hǎojiǔ bújiàn) dịch sang tiếng Việt nghĩa là gì?",
+            "options": [
+                "Rất vui được gặp",
+                "Tạm biệt hẹn gặp lại",
+                "Đã lâu không gặp",
+                "Dạo này khỏe không"
+            ],
+            "correct_answer": "Đã lâu không gặp"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '最近 / 你 / 忙吗 / 工作？'",
+            "pinyin_hint": "Nǐ zuìjìn gōngzuò máng ma?",
+            "correct_answer": "你最近工作忙吗"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi làm việc ở khu công nghiệp.'",
+            "pinyin_hint": "Wǒ zài gōngyèqū gōngzuò.",
+            "correct_answer": "我在工业区工作"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Điện thoại của tôi ở trên bàn.'",
+            "pinyin_hint": "Wǒ de shǒujī zài zhuōzi shàng.",
+            "correct_answer": "我的手机在桌子上"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '后面 / 生产楼的 / 车棚 / 是 / 吗？'",
+            "pinyin_hint": "Chēpéng shì shēngchǎnlóu de hòumian ma?",
+            "correct_answer": "车棚是生产楼的后面吗"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '他在外面。'",
+            "pinyin_hint": "Tā zài wàimian.",
+            "correct_answer": "Anh ấy ở bên ngoài"
+        }
+    ]
+}

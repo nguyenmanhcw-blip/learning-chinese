@@ -1,0 +1,342 @@
+{
+    "lesson": 8,
+    "title": "复习 - Ôn tập tổng hợp",
+    "================ PHẦN 1: TỪ VỰNG ÔN TẬP TỔNG HỢP (VOCABULARY) ================": "Danh mục từ vựng cốt lõi xuất hiện trong đề thi để nạp Flashcard",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "复习",
+            "pinyin": "fùxí",
+            "vietnamese_display": "Ôn tập",
+            "accepted_keywords": [
+                "ôn tập",
+                "học lại"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "电视",
+            "pinyin": "diànshì",
+            "vietnamese_display": "Tivi, truyền hình",
+            "accepted_keywords": [
+                "tivi",
+                "ti vi",
+                "truyền hình"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "飞机",
+            "pinyin": "fēijī",
+            "vietnamese_display": "Máy bay",
+            "accepted_keywords": [
+                "máy bay",
+                "phi cơ"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "米饭",
+            "pinyin": "mǐfàn",
+            "vietnamese_display": "Cơm, cơm trắng",
+            "accepted_keywords": [
+                "cơm",
+                "cơm trắng",
+                "mễ phạn"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "学习",
+            "pinyin": "xuéxí",
+            "vietnamese_display": "Học, học tập",
+            "accepted_keywords": [
+                "học",
+                "học tập"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "饭馆儿",
+            "pinyin": "fànguǎnr",
+            "vietnamese_display": "Nhà hàng, quán ăn",
+            "accepted_keywords": [
+                "nhà hàng",
+                "quán ăn",
+                "tiệm ăn"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "女儿",
+            "pinyin": "nǚ'ér",
+            "vietnamese_display": "Con gái",
+            "accepted_keywords": [
+                "con gái"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "天气",
+            "pinyin": "tiānqì",
+            "vietnamese_display": "Thời tiết",
+            "accepted_keywords": [
+                "thời tiết"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "冷",
+            "pinyin": "lěng",
+            "vietnamese_display": "Lạnh",
+            "accepted_keywords": [
+                "lạnh",
+                "rét"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "医生",
+            "pinyin": "yīshēng",
+            "vietnamese_display": "Bác sĩ",
+            "accepted_keywords": [
+                "bác sĩ",
+                "bác sỹ"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "同学",
+            "pinyin": "tóngxué",
+            "vietnamese_display": "Bạn cùng học, bạn học",
+            "accepted_keywords": [
+                "bạn cùng học",
+                "bạn học",
+                "bạn cùng lớp"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "出租车",
+            "pinyin": "chūzūchē",
+            "vietnamese_display": "Xe taxi",
+            "accepted_keywords": [
+                "taxi",
+                "xe taxi"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "张小姐",
+            "pinyin": "Zhāng xiǎojie",
+            "vietnamese_display": "Cô Trương / Cô tiểu thư họ Trương",
+            "accepted_keywords": [
+                "cô trương",
+                "chị trương"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT/CÂU HỘI THOẠI (SENTENCES) ================": "Dùng cho phần dịch câu nâng cao hoặc luyện hội thoại phản xạ",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Thầy giáo Lý đang gọi điện thoại kìa.",
+            "hanzi": "李老师在打电话呢。",
+            "pinyin_hint": "Lǐ lǎoshī zài dǎ diànhuà ne."
+        },
+        {
+            "id": 2,
+            "vietnamese": "Trong nhà có rất nhiều táo.",
+            "hanzi": "家里有很多苹果。",
+            "pinyin_hint": "Jiā lǐ yǒu hěn duō píngguǒ."
+        },
+        {
+            "id": 3,
+            "vietnamese": "Chúng ta đi đến nhà hàng phía trước ăn cơm, thấy thế nào?",
+            "hanzi": "我们去前面那个饭馆儿吃饭，怎么样？",
+            "pinyin_hint": "Wǒmen qù qiánmian nàge fànguǎnr chīfàn, zěnmeyàng?"
+        },
+        {
+            "id": 4,
+            "vietnamese": "Tôi và con gái đều thích xem phim.",
+            "hanzi": "我和女儿都爱看电影。",
+            "pinyin_hint": "Wǒ hé nǚ'ér dōu ài kàn diànyǐng."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Không có gì, chào ông Vương, mời ngồi.",
+            "hanzi": "不客气，王先生，请坐。",
+            "pinyin_hint": "Bú kèqi, Wáng xiānsheng, qǐng zuò."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Người Trung Quốc thích uống trà.",
+            "hanzi": "中国人喜欢喝茶。",
+            "pinyin_hint": "Zhōngguórén xǐhuan hē chá."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Hôm qua thời tiết Bắc Kinh thế nào? - Rất lạnh.",
+            "hanzi": "昨天北京天气怎么样？- 很冷。",
+            "pinyin_hint": "Zuótiān Běijīng tiānqì zěnmeyàng? - Hěn lěng."
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA ĐỌC HIỂU TỔNG HỢP (TEST QUESTIONS) ================": "Hệ thống bài kiểm tra 15 câu bám sát đề thi trang 106-110",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Đọc câu hỏi và chọn câu trả lời tương ứng: '哪个是你的同学？' (Ai là bạn học của bạn?)",
+            "options": [
+                "这个 (Cái này/Người này)",
+                "没 (Không)",
+                "学校 (Trường học)",
+                "会说一些 (Biết nói một ít)"
+            ],
+            "correct_answer": "Este -> 这个"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Chọn câu trả lời phản xạ chính xác: '你汉语怎么样？' (Tiếng Trung của bạn thế nào?)",
+            "options": [
+                "我爸爸妈妈",
+                "会说一些 (Biết nói một ít)",
+                "没",
+                "这个"
+            ],
+            "correct_answer": "会说一些"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành câu hỏi phản xạ: '你看见张小姐了吗？' (Bạn có nhìn thấy cô Trương không?)",
+            "options": [
+                "没 (Chưa/Không)",
+                "学校",
+                "这个",
+                "会说一些"
+            ],
+            "correct_answer": "没"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Chọn câu phản hồi phù hợp ngữ cảnh: '对不起，他们是谁？' (Xin lỗi, họ là ai?)",
+            "options": [
+                "会说一些",
+                "我爸爸妈妈 (Bố mẹ của tôi)",
+                "学校",
+                "这个"
+            ],
+            "correct_answer": "我爸爸妈妈"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Chọn câu trả lời chính xác: '你现在住在哪儿？' (Bây giờ bạn đang sống ở đâu?)",
+            "options": [
+                "这个",
+                "没",
+                "学校 (Trường học)",
+                "会说一些"
+            ],
+            "correct_answer": "学校"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Tìm từ điền khuyết thích hợp (Trang 110): '中国人喜欢喝________。'",
+            "options": [
+                "名字",
+                "东西",
+                "茶",
+                "冷"
+            ],
+            "correct_answer": "茶"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Điền từ thích hợp vào chỗ trống dựa trên bài tập số 37: '喂，中午你买什么________ le？'",
+            "options": [
+                "写",
+                "名字",
+                "东西",
+                "冷"
+            ],
+            "correct_answer": "东西"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Điền từ loại thích hợp vào câu số 38: '他少________ le 一个零。 (Anh ấy viết thiếu một số 0)'",
+            "options": [
+                "写 (viết)",
+                "冷",
+                "名字",
+                "茶"
+            ],
+            "correct_answer": "写"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Dựa trên hội thoại số 40, hoàn thành câu trả lời về thời tiết: 'A: 昨天北京天气怎么样？ — B: 很________。'",
+            "options": [
+                "多少",
+                "名字",
+                "冷",
+                "东西"
+            ],
+            "correct_answer": "冷"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của câu '李老师在打电话呢。' là gì?",
+            "options": [
+                "Thầy Lý đang lên lớp học.",
+                "Thầy Lý đang gọi điện thoại.",
+                "Thầy Lý đang ăn cơm trưa.",
+                "Thầy Lý đang đi xem phim."
+            ],
+            "correct_answer": "Thầy Lý đang gọi điện thoại。"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Người Trung Quốc thích uống trà.'",
+            "pinyin_hint": "Zhōngguórén xǐhuan hē chá.",
+            "correct_answer": "中国人喜欢喝茶"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi và con gái đều thích xem phim.'",
+            "pinyin_hint": "Wǒ hé nǚ'ér dōu ài kàn diànyǐng.",
+            "correct_answer": "我和女儿都爱看电影"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Chúng ta đi đến nhà hàng phía trước ăn cơm nhé!'",
+            "pinyin_hint": "Wǒmen qù qiánmian nàge fànguǎnr chīfàn.",
+            "correct_answer": "我们去前面那个饭馆儿吃饭"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Hôm qua thời tiết Bắc Kinh rất lạnh.'",
+            "pinyin_hint": "Zuótiān Běijīng tiānqì hěn lěng.",
+            "correct_answer": "昨天北京天气很冷"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '家里有很多苹果。'",
+            "pinyin_hint": "Jiā lǐ yǒu hěn duō píngguǒ.",
+            "correct_answer": "Trong nhà có rất nhiều táo"
+        }
+    ]
+}

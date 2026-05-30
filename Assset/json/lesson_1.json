@@ -1,0 +1,525 @@
+{
+    "lesson": 1,
+    "title": "你好 - Xin chào!",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "vietnamese_display": "Bạn, anh, chị (ngôi thứ hai số ít)",
+            "accepted_keywords": [
+                "bạn",
+                "anh",
+                "chị",
+                "cậu",
+                "mày",
+                "ông",
+                "bà"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "vietnamese_display": "Khỏe, tốt, hay, ngon",
+            "accepted_keywords": [
+                "khỏe",
+                "tốt",
+                "hay",
+                "ngon",
+                "được",
+                "ok"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "vietnamese_display": "Tôi, tớ, tao (ngôi thứ nhất số ít)",
+            "accepted_keywords": [
+                "tôi",
+                "tớ",
+                "tao",
+                "mình",
+                "em",
+                "anh"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "vietnamese_display": "Gọi, tên là",
+            "accepted_keywords": [
+                "gọi",
+                "tên là",
+                "kêu"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "什么",
+            "pinyin": "shénme",
+            "vietnamese_display": "Gì, cái gì",
+            "accepted_keywords": [
+                "gì",
+                "cái gì",
+                "chi"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "名字",
+            "pinyin": "míngzi",
+            "vietnamese_display": "Tên",
+            "accepted_keywords": [
+                "tên",
+                "tên gọi"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "您",
+            "pinyin": "nín",
+            "vietnamese_display": "Ngài, ông, bà (biểu thị sự trang trọng)",
+            "accepted_keywords": [
+                "ngài",
+                "ông",
+                "bà",
+                "bác",
+                "thầy",
+                "cô"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "你们",
+            "pinyin": "nǐmen",
+            "vietnamese_display": "Các bạn, các anh, các chị (số nhiều)",
+            "accepted_keywords": [
+                "các bạn",
+                "các anh",
+                "các chị",
+                "mọi người",
+                "chúng mày"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "他",
+            "pinyin": "tā",
+            "vietnamese_display": "Anh ấy, ông ấy (ngôi thứ ba số ít nam)",
+            "accepted_keywords": [
+                "anh ấy",
+                "ông ấy",
+                "hắn",
+                "nó",
+                "cậu ấy"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "她",
+            "pinyin": "tā",
+            "vietnamese_display": "Cô ấy, bà ấy (ngôi thứ ba số ít nữ)",
+            "accepted_keywords": [
+                "cô ấy",
+                "bà ấy",
+                "chị ấy",
+                "nó",
+                "nàng"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "再见",
+            "pinyin": "zàijiàn",
+            "vietnamese_display": "Tạm biệt, hẹn gặp lại",
+            "accepted_keywords": [
+                "tạm biệt",
+                "hẹn gặp lại",
+                "bye"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "老师",
+            "pinyin": "lǎoshī",
+            "vietnamese_display": "Thầy giáo, cô giáo",
+            "accepted_keywords": [
+                "thầy giáo",
+                "cô giáo",
+                "thầy",
+                "cô",
+                "giáo viên"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "大卫",
+            "pinyin": "Dàwèi",
+            "vietnamese_display": "David (Tên riêng)",
+            "accepted_keywords": [
+                "đại vệ",
+                "david"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "王丽",
+            "pinyin": "Wáng Lì",
+            "vietnamese_display": "Vương Lệ (Tên riêng)",
+            "accepted_keywords": [
+                "vương lệ"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "林总",
+            "pinyin": "Lín zǒng",
+            "vietnamese_display": "Tổng giám đốc Lâm",
+            "accepted_keywords": [
+                "tổng giám đốc lâm",
+                "giám đốc lâm",
+                "sếp lâm"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "王林",
+            "pinyin": "Wáng Lín",
+            "vietnamese_display": "Vương Lâm (Tên riêng)",
+            "accepted_keywords": [
+                "vương lâm"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "阮文安",
+            "pinyin": "Ruǎn Wén'an",
+            "vietnamese_display": "阮文安 (Tên riêng Việt Nam)",
+            "accepted_keywords": [
+                "nguyễn văn an"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "中国人",
+            "pinyin": "Zhōngguórén",
+            "vietnamese_display": "Người Trung Quốc",
+            "accepted_keywords": [
+                "người trung quốc",
+                "người trung hoa"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "沙发",
+            "pinyin": "shāfā",
+            "vietnamese_display": "Ghế sofa",
+            "accepted_keywords": [
+                "ghế sofa",
+                "sofa",
+                "ghế nệm"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "爷爷",
+            "pinyin": "yéye",
+            "vietnamese_display": "Ông nội",
+            "accepted_keywords": [
+                "ông nội",
+                "ông"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "妹妹",
+            "pinyin": "mèimei",
+            "vietnamese_display": "Em gái",
+            "accepted_keywords": [
+                "em gái"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "哥哥",
+            "pinyin": "gēge",
+            "vietnamese_display": "Anh trai",
+            "accepted_keywords": [
+                "anh trai",
+                "anh"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "咖啡",
+            "pinyin": "kāfēi",
+            "vietnamese_display": "Cà phê",
+            "accepted_keywords": [
+                "cà phê",
+                "cafe"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "可乐",
+            "pinyin": "kělè",
+            "vietnamese_display": "Nước ngọt Coca Cola, Cola",
+            "accepted_keywords": [
+                "coca",
+                "cola",
+                "coca cola",
+                "nước ngọt"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "迟到",
+            "pinyin": "chídào",
+            "vietnamese_display": "Đến muộn, đi trễ",
+            "accepted_keywords": [
+                "đến muộn",
+                "đi trễ",
+                "trễ giờ",
+                "muộn"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "公司",
+            "pinyin": "gōngsī",
+            "vietnamese_display": "Công ty",
+            "accepted_keywords": [
+                "công ty"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "休息",
+            "pinyin": "xiūxi",
+            "vietnamese_display": "Nghỉ ngơi",
+            "accepted_keywords": [
+                "nghỉ ngơi",
+                "nghỉ"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Chào giám đốc Lâm!",
+            "hanzi": "林总，您好！",
+            "pinyin_hint": "Lín zǒng, nín hǎo!"
+        },
+        {
+            "id": 2,
+            "vietnamese": "Chào các bạn!",
+            "hanzi": "你们好！",
+            "pinyin_hint": "Nǐmen hǎo!"
+        },
+        {
+            "id": 3,
+            "vietnamese": "Các bạn tên là gì?",
+            "hanzi": "你们叫什么名字？",
+            "pinyin_hint": "Nǐmen jiào shénme míngzi?"
+        },
+        {
+            "id": 4,
+            "vietnamese": "Tôi tên là Vương Lệ, anh ấy tên là David.",
+            "hanzi": "我叫王丽，他叫大卫。",
+            "pinyin_hint": "Wǒ jiào Wáng Lì, tā jiào Dàwèi."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Tạm biệt giám đốc Lâm!",
+            "hanzi": "林总，再见！",
+            "pinyin_hint": "Lín zǒng, zàijiàn!"
+        },
+        {
+            "id": 6,
+            "vietnamese": "Em chào thầy ạ! / Em chào cô ạ!",
+            "hanzi": "老师好！",
+            "pinyin_hint": "Lǎoshī hǎo!"
+        },
+        {
+            "id": 7,
+            "vietnamese": "Tôi tên là Vương Lâm, bạn tên là gì?",
+            "hanzi": "我叫王 lin，你叫什么名字？",
+            "pinyin_hint": "Wǒ jiào Wáng Lín, nǐ叫 shénme míngzi?"
+        },
+        {
+            "id": 8,
+            "vietnamese": "Tôi là người Trung Quốc.",
+            "hanzi": "我是中国人。",
+            "pinyin_hint": "Wǒ shì Zhōngguórén."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Cô ấy tên là Mary, anh ấy tên là Nguyễn Văn An.",
+            "hanzi": "她叫玛丽, 他叫阮文安。",
+            "pinyin_hint": "Tā jiào Mǎlì, tā jiào Ruǎn Wén'an."
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi bám sát giáo trình Bài 1",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào dưới đây là đại từ nhân xưng kính trọng dùng cho người bề trên (Ngài, ông, bà)?",
+            "options": [
+                "你",
+                "您",
+                "你们",
+                "他"
+            ],
+            "correct_answer": "您"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của từ '再见' (zàijiàn) là gì?",
+            "options": [
+                "Xin chào",
+                "Cảm ơn",
+                "Tạm biệt, hẹn gặp lại",
+                "Xin hỏi"
+            ],
+            "correct_answer": "Tạm biệt, hẹn gặp lại"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Từ '老师' có phiên âm Pinyin đúng là gì?",
+            "options": [
+                "lǎoshī",
+                "lǎosī",
+                "nǎoshī",
+                "lāoshī"
+            ],
+            "correct_answer": "lǎoshī"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa của từ '什么' (shénme) là gì?",
+            "options": [
+                "Tên gọi",
+                "Ai",
+                "Cái gì, gì",
+                "Nước nào"
+            ],
+            "correct_answer": "Cái gì, gì"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Ghế Sofa'?",
+            "options": [
+                "咖啡",
+                "可乐",
+                "沙发",
+                "公司"
+            ],
+            "correct_answer": "沙发"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành hội thoại sau: 'A: 林总，您好！ — B: ________！'",
+            "options": [
+                "谢谢",
+                "再见",
+                "你们好",
+                "再见林总"
+            ],
+            "correct_answer": "你们好"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp điền vào chỗ trống: '你们叫什么________？'",
+            "options": [
+                "好",
+                "名字",
+                "老师",
+                "什么"
+            ],
+            "correct_answer": "名字"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Điền từ thích hợp: '我________王丽，他________大卫。'",
+            "options": [
+                "是 / 叫",
+                "叫 / 叫",
+                "姓 / 叫",
+                "叫 / 是"
+            ],
+            "correct_answer": "叫 / 叫"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Điền cấu trúc chính xác: '我是________。 (Tôi là người Trung Quốc)'",
+            "options": [
+                "中国人",
+                "越南人",
+                "大卫",
+                "林总"
+            ],
+            "correct_answer": "中国人"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Học sinh chào giáo viên thì nói thế nào cho đúng ngữ pháp?",
+            "options": [
+                "老师好",
+                "好老师",
+                "你好老师",
+                "你们好老师"
+            ],
+            "correct_answer": "老师好"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Tạm biệt giám đốc Lâm!'",
+            "pinyin_hint": "Lín zǒng, zàijiàn!",
+            "correct_answer": "林总再见"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Các bạn tên là gì?'",
+            "pinyin_hint": "Nǐmen jiào shénme míngzi?",
+            "correct_answer": "你们叫什么名字"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Tôi là người Trung Quốc.'",
+            "pinyin_hint": "Wǒ shì Zhōngguórén.",
+            "correct_answer": "我是中国人"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Em chào thầy/cô ạ!'",
+            "pinyin_hint": "Lǎoshī hǎo!",
+            "correct_answer": "老师好"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Việt câu sau: '林总，您好！'",
+            "pinyin_hint": "Lín zǒng, nín hǎo!",
+            "correct_answer": "Chào giám đốc Lâm"
+        }
+    ]
+}

@@ -1,0 +1,564 @@
+{
+    "lesson": 4,
+    "title": "今天几月几号? - Hôm nay ngày mấy tháng mấy?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "知道",
+            "pinyin": "zhīdào",
+            "vietnamese_display": "Biết",
+            "accepted_keywords": [
+                "biết",
+                "hiểu"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "今天",
+            "pinyin": "jīntiān",
+            "vietnamese_display": "Hôm nay",
+            "accepted_keywords": [
+                "hôm nay",
+                "nay"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "月",
+            "pinyin": "yuè",
+            "vietnamese_display": "Tháng",
+            "accepted_keywords": [
+                "tháng"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "号",
+            "pinyin": "hào",
+            "vietnamese_display": "Ngày, số",
+            "accepted_keywords": [
+                "ngày",
+                "mùng",
+                "số"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "生日",
+            "pinyin": "shēngrì",
+            "vietnamese_display": "Sinh nhật",
+            "accepted_keywords": [
+                "sinh nhật",
+                "ngày sinh"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "快乐",
+            "pinyin": "kuàilè",
+            "vietnamese_display": "Vui vẻ, hạnh phúc",
+            "accepted_keywords": [
+                "vui vẻ",
+                "hạnh phúc",
+                "vui"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "的",
+            "pinyin": "de",
+            "vietnamese_display": "Của (Trợ từ kết cấu biểu thị quan hệ sở hữu/tu sức)",
+            "accepted_keywords": [
+                "của"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "岁",
+            "pinyin": "suì",
+            "vietnamese_display": "Tuổi",
+            "accepted_keywords": [
+                "tuổi"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "几",
+            "pinyin": "jǐ",
+            "vietnamese_display": "Mấy (Dùng cho số lượng ước tính nhỏ hơn 10)",
+            "accepted_keywords": [
+                "mấy",
+                "vài"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "多少",
+            "pinyin": "duōshao",
+            "vietnamese_display": "Bao nhiêu",
+            "accepted_keywords": [
+                "bao nhiêu",
+                "nhiêu"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "礼物",
+            "pinyin": "lǐwù",
+            "vietnamese_display": "Quà, món quà",
+            "accepted_keywords": [
+                "quà",
+                "món quà",
+                "quà tặng"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "电脑",
+            "pinyin": "diànnǎo",
+            "vietnamese_display": "Máy tính, máy vi tính",
+            "accepted_keywords": [
+                "máy tính",
+                "máy vi tính",
+                "laptop"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "毕业",
+            "pinyin": "bìyè",
+            "vietnamese_display": "Tốt nghiệp",
+            "accepted_keywords": [
+                "tốt nghiệp",
+                "ra trường"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "手机",
+            "pinyin": "shǒujī",
+            "vietnamese_display": "Điện thoại di động",
+            "accepted_keywords": [
+                "điện thoại",
+                "điện thoại di động",
+                "đt"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "手机号码",
+            "pinyin": "shǒujī hàomǎ",
+            "vietnamese_display": "Số điện thoại",
+            "accepted_keywords": [
+                "số điện thoại",
+                "sđt",
+                "số đt"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "出生",
+            "pinyin": "chūshēng",
+            "vietnamese_display": "Sinh ra, chào đời",
+            "accepted_keywords": [
+                "sinh ra",
+                "chào đời",
+                "sinh"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "国庆节",
+            "pinyin": "Guóqìng jié",
+            "vietnamese_display": "Lễ Quốc khánh, ngày Quốc khánh",
+            "accepted_keywords": [
+                "quốc khánh",
+                "lễ quốc khánh",
+                "ngày quốc khánh"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "昨天",
+            "pinyin": "zuótiān",
+            "vietnamese_display": "Hôm qua",
+            "accepted_keywords": [
+                "hôm qua",
+                "qua"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "明天",
+            "pinyin": "míngtiān",
+            "vietnamese_display": "Ngày mai",
+            "accepted_keywords": [
+                "ngày mai",
+                "mai"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "前天",
+            "pinyin": "qiántiān",
+            "vietnamese_display": "Hôm kia",
+            "accepted_keywords": [
+                "hôm kia",
+                "kia"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "后天",
+            "pinyin": "hòutiān",
+            "vietnamese_display": "Ngày kìa, ngày mốt",
+            "accepted_keywords": [
+                "ngày mốt",
+                "ngày kìa",
+                "mốt"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "百",
+            "pinyin": "bǎi",
+            "vietnamese_display": "Trăm",
+            "accepted_keywords": [
+                "trăm"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "千",
+            "pinyin": "qiān",
+            "vietnamese_display": "Nghìn, ngàn",
+            "accepted_keywords": [
+                "nghìn",
+                "ngàn"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "万",
+            "pinyin": "wàn",
+            "vietnamese_display": "Vạn (Mười nghìn)",
+            "accepted_keywords": [
+                "vạn",
+                "mười nghìn",
+                "mười ngàn"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "雄王节",
+            "pinyin": "Xióngwáng jié",
+            "vietnamese_display": "Giỗ tổ Hùng Vương, ngày Hùng Vương",
+            "accepted_keywords": [
+                "giỗ tổ hùng vương",
+                "hùng vương",
+                "ngày hùng vương"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "大学生",
+            "pinyin": "dàxuéshēng",
+            "vietnamese_display": "Sinh viên, sinh viên đại học",
+            "accepted_keywords": [
+                "sinh viên",
+                "sinh viên đại học"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "电话",
+            "pinyin": "diànhuà",
+            "vietnamese_display": "Điện thoại",
+            "accepted_keywords": [
+                "điện thoại"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Hôm nay ngày mấy tháng mấy? - Hôm nay là ngày 12 tháng 11.",
+            "hanzi": "今天几月几号？- 今天十一月十二号。",
+            "pinyin_hint": "Jīntiān jǐ yuè jǐ hào? - Jīntiān shíyī yuè shí'èr hào."
+        },
+        {
+            "id": 2,
+            "vietnamese": "Hôm nay là sinh nhật của David phải không?",
+            "hanzi": "今天 Thùy 大卫 de 生日吗？",
+            "pinyin_hint": "Jīntiān shì Dàwèi de shēngrì ma?"
+        },
+        {
+            "id": 3,
+            "vietnamese": "Đúng vậy, hôm nay là sinh nhật của anh ấy. David, sinh nhật vui vẻ!",
+            "hanzi": "对，今天是他的生日。大卫，生日快乐！",
+            "pinyin_hint": "Duì, Kiên trì shì tā de shēngrì. Dàwèi, shēngrì kuàilè!"
+        },
+        {
+            "id": 4,
+            "vietnamese": "Cảm ơn bạn! Đây là quà sinh nhật của tôi à?",
+            "hanzi": "谢谢你！这是我的生日礼物吗？",
+            "pinyin_hint": "Xièxie nǐ! Zhè shì wǒ de shēngrì lǐwù ma?"
+        },
+        {
+            "id": 5,
+            "vietnamese": "Năm nay bạn bao nhiêu tuổi rồi? - Năm nay tôi 25 tuổi.",
+            "hanzi": "你今年多少岁了？- 我今年二十五岁。",
+            "pinyin_hint": "Nǐ jīnnián duōshao suì le? - Wǒ jīnnián èrshíwǔ suì."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Đó không phải là máy tính của tôi, đó là máy tính của giáo viên mới.",
+            "hanzi": "那不是我的电脑, 那是新老师的电脑。",
+            "pinyin_hint": "Nà búshì wǒ de diànnǎo, nà shì xīn lǎoshī de diànnǎo."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Số điện thoại di động của bạn là bao nhiêu?",
+            "hanzi": "你的手机号码是多少？",
+            "pinyin_hint": "Nǐ de shǒujī hàomǎ shì duōshao?"
+        },
+        {
+            "id": 8,
+            "vietnamese": "Tôi tốt nghiệp năm 2025.",
+            "hanzi": "我二零二五年毕业。",
+            "pinyin_hint": "Wǒ èrlíng'èrwǔ nián bìyè."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Bạn có biết sinh nhật của cô giáo không?",
+            "hanzi": "你知道女老师 de 生日 ma？",
+            "pinyin_hint": "Nǐ zhīdào nǚ lǎoshī de shēngrì ma?"
+        },
+        {
+            "id": 10,
+            "vietnamese": "Ngày Quốc khánh Việt Nam là ngày mùng 2 tháng 9.",
+            "hanzi": "越南国庆节是九月二号。",
+            "pinyin_hint": "Yuènán Guóqìng jié shì jiǔ yuè èr hào."
+        },
+        {
+            "id": 11,
+            "vietnamese": "Đây là điện thoại iPhone của bố tôi.",
+            "hanzi": "这是我爸爸 de 苹果手机。",
+            "pinyin_hint": "Zhè shì wǒ bàba de Píngguǒ shǒujī."
+        },
+        {
+            "id": 12,
+            "vietnamese": "Bác sĩ Vương sinh ngày 14 tháng 5 năm 1980.",
+            "hanzi": "王医生一九八零年五月十四号出生。",
+            "pinyin_hint": "Wáng yīshēng yījiǔbālíng nián wǔyuè shísì hào chūshēng."
+        },
+        {
+            "id": 13,
+            "vietnamese": "Hôm nay là ngày 19 tháng 12, ngày mai là ngày 20 tháng 12.",
+            "hanzi": "今天十二月十九号，明天十二月二十号。",
+            "pinyin_hint": "Jīntiān shí'èr yuè shíjiǔ hào, míngtiān shí'èr yuè èrshí hào."
+        },
+        {
+            "id": 14,
+            "vietnamese": "Hôm qua là ngày mấy? Hôm qua là ngày mùng 10 tháng 1.",
+            "hanzi": "昨天几号？昨天是一月十号。",
+            "pinyin_hint": "Zuótiān jǐ hào? Zuótiān shì yī yuè shí hào."
+        },
+        {
+            "id": 15,
+            "vietnamese": "Sách tiếng Trung của bạn ở đâu? Đó là sách tiếng Trung của tôi.",
+            "hanzi": "你的汉语书在哪里？那是我的汉语书。",
+            "pinyin_hint": "Nǐ de Hànyǔ shū zài nǎli? Nà shì wǒ de Hànyǔ shū."
+        },
+        {
+            "id": 16,
+            "vietnamese": "Hiệu trưởng của chúng tôi năm nay 49 tuổi rồi.",
+            "hanzi": "我们的校长今年四十九岁了。",
+            "pinyin_hint": "Wǒmen de xiàozhǎng jīnnián sìshíjiǔ suì le."
+        },
+        {
+            "id": 17,
+            "vietnamese": "Bố của Vương Lâm là chủ quản sản xuất của công ty Samsung.",
+            "hanzi": "王林的爸爸是三星公司的生产主管。",
+            "pinyin_hint": "Wáng Lín de bàba shì Sānxīng gōngsī de shēngchǎn zhǔguǎn."
+        },
+        {
+            "id": 20,
+            "vietnamese": "Hôm nay là ngày Giỗ tổ Hùng Vương phải không?",
+            "hanzi": "今天 Thu Thảo 雄王节 ma？",
+            "pinyin_hint": "Jīntiān shì Xióngwáng jié ma?"
+        },
+        {
+            "id": 19,
+            "vietnamese": "Học sinh mới năm nay bao nhiêu tuổi? Em ấy 18 tuổi.",
+            "hanzi": "新学生今年多少岁？他十八岁。",
+            "pinyin_hint": "Xīn xuéshēng jīnnián duōshao suì? Tā shíbā suì."
+        },
+        {
+            "id": 20,
+            "vietnamese": "Chào cô Phương, cô có biết số điện thoại của giám đốc Vương không?",
+            "hanzi": "小芳老师好，你知道王经理 de 手机号码 ma？",
+            "pinyin_hint": "Xiǎofāng lǎoshī hǎo, nǐ zhīdào Wáng jīnglǐ de shǒujī hàomǎ ma?"
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 4",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Máy tính / Máy vi tính'?",
+            "options": [
+                "手机",
+                "电脑",
+                "礼物",
+                "电话"
+            ],
+            "correct_answer": "电脑"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ/danh từ '昨天' (zuótiān) là gì?",
+            "options": [
+                "Hôm nay",
+                "Ngày mai",
+                "Hôm qua",
+                "Hôm kia"
+            ],
+            "correct_answer": "Hôm qua"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Từ '毕业' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "bǐ yè",
+                "bì yè",
+                "bī yè",
+                "bí yè"
+            ],
+            "correct_answer": "bì yè"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Trong tiếng Trung, khi muốn hỏi tuổi của người cùng trang lứa hoặc thanh niên, ta dùng từ nghi vấn nào?",
+            "options": [
+                "几月",
+                "多少岁",
+                "什么",
+                "哪国"
+            ],
+            "correct_answer": "多少岁"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Số 'Vạn' (10,000) trong tiếng Trung viết bằng chữ Hán nào?",
+            "options": [
+                "百",
+                "千",
+                "万",
+                "亿"
+            ],
+            "correct_answer": "万"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp điền vào kết cấu sở hữu sau: '这是老师________汉语书。'",
+            "options": [
+                "吗",
+                "的",
+                "是",
+                "几"
+            ],
+            "correct_answer": "的"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Quy tắc nói thời gian trong tiếng Trung sắp xếp theo thứ tự nào?",
+            "options": [
+                "Từ nhỏ đến lớn (Ngày -> Tháng -> Năm)",
+                "Từ lớn đến nhỏ (Năm -> Tháng -> Ngày)",
+                "Chỉ nói Ngày và Tháng không nói Năm",
+                "Giống hoàn toàn thứ tự tiếng Việt"
+            ],
+            "correct_answer": "Từ lớn đến nhỏ (Năm -> Tháng -> Ngày)"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Điền từ nghi vấn phù hợp để hỏi ngày tháng: '今天________月________号？'",
+            "options": [
+                "多少 / 多少",
+                "几 / 几",
+                "什么 / 什么",
+                "几 / 多少"
+            ],
+            "correct_answer": "几 / 几"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '生日快乐' (shēngrì kuàilè) dùng trong ngữ cảnh nào?",
+            "options": [
+                "Chào hỏi lần đầu gặp mặt",
+                "Chúc mừng sinh nhật",
+                "Chào tạm biệt ra về",
+                "Chúc mừng tốt nghiệp ra trường"
+            ],
+            "correct_answer": "Chúc mừng sinh nhật"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Dịch cụm từ 'Số điện thoại của cô ấy' sang tiếng Trung sao cho đúng ngữ pháp định ngữ?",
+            "options": [
+                "她的手机号码",
+                "手机号码她",
+                "她的手机",
+                "她手机号码"
+            ],
+            "correct_answer": "她的手机号码"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Hôm nay ngày 12 tháng 11.'",
+            "pinyin_hint": "Jīntiān shíyī yuè shí'èr hào.",
+            "correct_answer": "今天十一月十二号"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Năm nay tôi 25 tuổi.'",
+            "pinyin_hint": "Wǒ jīnnián èrshíwǔ suì.",
+            "correct_answer": "我今年二十五岁"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Đó không phải là máy tính của tôi.'",
+            "pinyin_hint": "Nà búshì wǒ de diànnǎo.",
+            "correct_answer": "那不是我的电脑"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Số điện thoại di động của bạn là bao nhiêu?'",
+            "pinyin_hint": "Nǐ de shǒujī hàomǎ shì duōshao?",
+            "correct_answer": "你的手机号码是多少"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '越南国庆节是九月二号。'",
+            "pinyin_hint": "Yuènán Guóqìng jié shì jiǔ yuè èr hào.",
+            "correct_answer": "Quốc khánh Việt Nam là ngày mùng 2 tháng 9"
+        }
+    ]
+}

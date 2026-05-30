@@ -1,0 +1,592 @@
+{
+    "lesson": 6,
+    "title": "你要买什么? - Bạn muốn mua gì?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "买",
+            "pinyin": "mǎi",
+            "vietnamese_display": "Mua",
+            "accepted_keywords": [
+                "mua"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "看",
+            "pinyin": "kàn",
+            "vietnamese_display": "Nhìn, xem, xem xét",
+            "accepted_keywords": [
+                "nhìn",
+                "xem",
+                "xem xét",
+                "ngó"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "香蕉",
+            "pinyin": "xiangjiāo",
+            "vietnamese_display": "Chuối, quả chuối",
+            "accepted_keywords": [
+                "chuối",
+                "quả chuối"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "新鲜",
+            "pinyin": "xīnxiān",
+            "vietnamese_display": "Tươi, tươi ngon, tươi mới",
+            "accepted_keywords": [
+                "tươi",
+                "tươi ngon",
+                "tươi mới",
+                "mới"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "斤",
+            "pinyin": "jīn",
+            "vietnamese_display": "Cân Trung Quốc (Bằng 0.5kg)",
+            "accepted_keywords": [
+                "cân",
+                "jin",
+                "nửa cân",
+                "0.5kg"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "块",
+            "pinyin": "kuài",
+            "vietnamese_display": "Đồng, tệ (Lượng từ tiền tệ, khẩu ngữ)",
+            "accepted_keywords": [
+                "đồng",
+                "tệ",
+                "kuai",
+                "gốc"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "元",
+            "pinyin": "yuán",
+            "vietnamese_display": "Đồng, nhân dân tệ (Dùng trong văn viết)",
+            "accepted_keywords": [
+                "đồng",
+                "tệ",
+                "yuan",
+                "nhân dân tệ"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "毛",
+            "pinyin": "máo",
+            "vietnamese_display": "Hào (Đơn vị bằng 1/10 đồng, khẩu ngữ)",
+            "accepted_keywords": [
+                "hào",
+                "mao"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "角",
+            "pinyin": "jiǎo",
+            "vietnamese_display": "Hào (Dùng trong văn viết)",
+            "accepted_keywords": [
+                "hào",
+                "jiao"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "别",
+            "pinyin": "bié",
+            "vietnamese_display": "Khác, cái khác",
+            "accepted_keywords": [
+                "khác",
+                "cái khác",
+                "khác biệt"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "不用",
+            "pinyin": "bú yòng",
+            "vietnamese_display": "Không cần, khỏi cần",
+            "accepted_keywords": [
+                "không cần",
+                "khỏi cần",
+                "khỏi"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "一共",
+            "pinyin": "yígòng",
+            "vietnamese_display": "Tổng cộng, tất cả",
+            "accepted_keywords": [
+                "tổng cộng",
+                "tất cả",
+                "gộp lại"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "给",
+            "pinyin": "gěi",
+            "vietnamese_display": "Cho, đưa cho",
+            "accepted_keywords": [
+                "cho",
+                "đưa cho",
+                "đưa"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "收",
+            "pinyin": "shōu",
+            "vietnamese_display": "Nhận, thu, nhận của",
+            "accepted_keywords": [
+                "nhận",
+                "thu",
+                "nhận của"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "找",
+            "pinyin": "zhǎo",
+            "vietnamese_display": "Trả lại (tiền thừa), tìm kiếm",
+            "accepted_keywords": [
+                "trả lại",
+                "thối lại",
+                "trả lại tiền thừa",
+                "tìm"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "便宜",
+            "pinyin": "piányi",
+            "vietnamese_display": "Rẻ, giá rẻ",
+            "accepted_keywords": [
+                "rẻ",
+                "giá rẻ"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "贵",
+            "pinyin": "guì",
+            "vietnamese_display": "Đắt, mắc, giá cao",
+            "accepted_keywords": [
+                "đắt",
+                "mắc",
+                "giá cao"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "个",
+            "pinyin": "gè",
+            "vietnamese_display": "Cái, chiếc, người (Lượng từ phổ biến nhất)",
+            "accepted_keywords": [
+                "cái",
+                "chiếc",
+                "người",
+                "con"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "张",
+            "pinyin": "zhāng",
+            "vietnamese_display": "Tờ, tấm, chiếc (Lượng từ cho vật mặt phẳng rộng: giấy, bàn, giường)",
+            "accepted_keywords": [
+                "tờ",
+                "tấm",
+                "chiếc",
+                "bức"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "条",
+            "pinyin": "tiáo",
+            "vietnamese_display": "Con, chiếc, sợi (Lượng từ cho vật dài, mềm: sông, quần, đường)",
+            "accepted_keywords": [
+                "con",
+                "chiếc",
+                "sợi",
+                "bài",
+                "đoạn"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "把",
+            "pinyin": "bǎ",
+            "vietnamese_display": "Cái, chiếc (Lượng từ cho vật có tay cầm/cán: ghế, ô, dao)",
+            "accepted_keywords": [
+                "cái",
+                "chiếc"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "件",
+            "pinyin": "jiàn",
+            "vietnamese_display": "Chiếc, bộ, sự (Lượng từ cho quần áo, sự việc)",
+            "accepted_keywords": [
+                "chiếc",
+                "bộ",
+                "sự",
+                "vụ",
+                "việc"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "本",
+            "pinyin": "běn",
+            "vietnamese_display": "Cuốn, quyển (Lượng từ cho sách vở)",
+            "accepted_keywords": [
+                "cuốn",
+                "quyển",
+                "tập"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "辆",
+            "pinyin": "liàng",
+            "vietnamese_display": "Chiếc, xe (Lượng từ cho xe cộ)",
+            "accepted_keywords": [
+                "chiếc",
+                "xe",
+                "con xe"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "双",
+            "pinyin": "shuāng",
+            "vietnamese_display": "Đôi, cặp (Lượng từ cho giày, đũa, mắt)",
+            "accepted_keywords": [
+                "đôi",
+                "cặp"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "衣服",
+            "pinyin": "yīfu",
+            "vietnamese_display": "Quần áo, áo quần",
+            "accepted_keywords": [
+                "quần áo",
+                "áo quần",
+                "áo",
+                "đồ"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "裤子",
+            "pinyin": "kùzi",
+            "vietnamese_display": "Cái quần",
+            "accepted_keywords": [
+                "quần",
+                "cái quần"
+            ]
+        },
+        {
+            "id": 28,
+            "hanzi": "鞋",
+            "pinyin": "xié",
+            "vietnamese_display": "Giày, giầy",
+            "accepted_keywords": [
+                "giày",
+                "giầy",
+                "đôi giày"
+            ]
+        },
+        {
+            "id": 29,
+            "hanzi": "书包",
+            "pinyin": "shūbāo",
+            "vietnamese_display": "Cặp sách, ba lô",
+            "accepted_keywords": [
+                "cặp sách",
+                "ba lô",
+                "cặp"
+            ]
+        },
+        {
+            "id": 30,
+            "hanzi": "面包",
+            "pinyin": "miànbāo",
+            "vietnamese_display": "Bánh mì",
+            "accepted_keywords": [
+                "bánh mì",
+                "bánh mỳ"
+            ]
+        },
+        {
+            "id": 31,
+            "hanzi": "奶茶",
+            "pinyin": "nǎichá",
+            "vietnamese_display": "Trà sữa",
+            "accepted_keywords": [
+                "trà sữa"
+            ]
+        },
+        {
+            "id": 32,
+            "hanzi": "大夫",
+            "pinyin": "dàifu",
+            "vietnamese_display": "Bác sĩ, thầy thuốc (Khẩu ngữ ngành y)",
+            "accepted_keywords": [
+                "bác sĩ",
+                "thầy thuốc",
+                "bác sỹ"
+            ]
+        },
+        {
+            "id": 33,
+            "hanzi": "做家务",
+            "pinyin": "zuò jiāwù",
+            "vietnamese_display": "Làm việc nhà, làm việc gia đình",
+            "accepted_keywords": [
+                "làm việc nhà",
+                "làm việc gia đình",
+                "việc nhà"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Chào bạn, tôi muốn mua trái cây, ở đây có trái cây gì thế?",
+            "hanzi": "你好，我想买水果, 这里有什么水果呢？",
+            "pinyin_hint": "Nǐ hǎo, wǒ xiǎng mǎi shuǐguǒ, zhèlǐ yǒu shénme shuǐguǒ ne?"
+        },
+        {
+            "id": 2,
+            "vietnamese": "Trái cây của chúng tôi đều ở đây, xin mời xem qua!",
+            "hanzi": "我们的水果都在这儿，请看一下！",
+            "pinyin_hint": "Wǒmen de shuǐguǒ dōu zài zhèr, qǐng kàn yí xià!"
+        },
+        {
+            "id": 3,
+            "vietnamese": "Tôi muốn mua một ít táo và chuối.",
+            "hanzi": "我要买一些苹果和香蕉。",
+            "pinyin_hint": "Wǒ yào mǎi yìxiē píngguǒ hé xiāngjiāo."
+        },
+        {
+            "id": 4,
+            "vietnamese": "Cho tôi hai cân táo và một cân chuối nhé, bao nhiêu tiền một cân?",
+            "hanzi": "给我两斤苹果和一斤香蕉吧，多少钱一斤？",
+            "pinyin_hint": "Gěi wǒ liǎng jīn píngguǒ hé yì jīn xiāngjiāo ba, duōshao qián yì jīn?"
+        },
+        {
+            "id": 5,
+            "vietnamese": "Táo năm tệ một cân, chuối rẻ hơn táo.",
+            "hanzi": "苹果五块钱一斤，香蕉比苹果便宜。",
+            "pinyin_hint": "Píngguǒ wǔ kuài qián yì jīn, xiāngjiāo bǐ píngguǒ piányi."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Không cần đâu, tổng cộng bao nhiêu tiền?",
+            "hanzi": "不用了，一共多少钱？",
+            "pinyin_hint": "Bú yòng le, yígòng duōshao qián?"
+        },
+        {
+            "id": 7,
+            "vietnamese": "Tổng cộng mười ba đồng rưỡi (13块5毛). Cám ơn, nhận của bạn hai mươi đồng, trả lại bạn sáu đồng rưỡi.",
+            "hanzi": "一共十三块五毛。谢谢，收你二十块，找你六块五。",
+            "pinyin_hint": "Yígòng shísān kuài wǔ máo. Xièxie, shōu nǐ èrshí kuài, zhǎo nǐ liù kuài wǔ."
+        },
+        {
+            "id": 8,
+            "vietnamese": "Cà phê đắt hơn trà, trà ngon hơn cà phê.",
+            "hanzi": "咖啡比茶贵，茶比咖啡好喝。",
+            "pinyin_hint": "Kāfēi bǐ chá guì, chá bǐ kāfēi hǎohē."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Dưa hấu không ngon bằng táo, táo không to bằng dưa hấu.",
+            "hanzi": "西瓜没有苹果好吃，苹果没有西瓜大。",
+            "pinyin_hint": "Xīguā méiyǒu píngguǒ hǎochī, píngguǒ méiyǒu xīguā dà."
+        },
+        {
+            "id": 10,
+            "vietnamese": "Đôi giày này bao nhiêu tiền? Tôi có thể thử một chút không?",
+            "hanzi": "这双鞋多少钱？我可以试一下吗？",
+            "pinyin_hint": "Zhè shuāng xié duōshao qián? Wǒ kěyǐ shì yí xià ma?"
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 6",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Trả lại tiền thừa / Thối tiền' trong giao dịch?",
+            "options": [
+                "买",
+                "收",
+                "找",
+                "给"
+            ],
+            "correct_answer": "找"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Đơn vị đo lường trọng lượng '斤' (jīn) của Trung Quốc bằng bao nhiêu kg thực tế?",
+            "options": [
+                "1 kg",
+                "0.5 kg",
+                "2 kg",
+                "1.5 kg"
+            ],
+            "correct_answer": "0.5 kg"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Lượng từ dùng cho các vật dài và mềm như 'Cái quần' (裤子) hay 'Con sông' là từ nào?",
+            "options": [
+                "张",
+                "条",
+                "把",
+                "件"
+            ],
+            "correct_answer": "条"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Lượng từ dùng riêng cho 'Xe cộ' (Xe máy, ô tô, xe đạp) viết là gì?",
+            "options": [
+                "本",
+                "辆",
+                "双",
+                "个"
+            ],
+            "correct_answer": "辆"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ chỉ tổng số tiền quyết toán '一共' (yígòng) nghĩa là gì?",
+            "options": [
+                "Không cần",
+                "Cái khác",
+                "Tổng cộng",
+                "Đắt quá"
+            ],
+            "correct_answer": "Tổng cộng"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc câu so sánh hơn chính xác trong tiếng Trung: 'Cà phê đắt hơn Trà'?",
+            "options": [
+                "咖啡茶比贵",
+                "咖啡比茶贵",
+                "茶比咖啡贵",
+                "咖啡贵比茶"
+            ],
+            "correct_answer": "咖啡比茶贵"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Điền từ thích hợp vào câu so sánh không bằng: '苹果________西瓜大。 (Táo không to bằng dưa hấu)'",
+            "options": [
+                "比",
+                "没有",
+                "不",
+                "一共"
+            ],
+            "correct_answer": "没有"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Chọn lượng từ thích hợp điền vào chỗ trống: '我有两________衣服和三________书。'",
+            "options": [
+                "件 / 本",
+                "条 / 张",
+                "把 / 辆",
+                "双 / 个"
+            ],
+            "correct_answer": "件 / 本"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Khi người bán hỏi '还要别的吗？' (Còn muốn mua cái khác không?), nếu không cần nữa bạn trả lời ra sao?",
+            "options": [
+                "谢谢",
+                "不用了",
+                "一共",
+                "便宜"
+            ],
+            "correct_answer": "不用了"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Cách đọc số tiền '13块5毛' (Mười ba đồng năm hào) tương ứng với số thập phân nào dưới đây?",
+            "options": [
+                "135元",
+                "13.05元",
+                "13.5元",
+                "1.35元"
+            ],
+            "correct_answer": "13.5元"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung bám sát cấu trúc so sánh hơn: 'Chuối rẻ hơn táo.'",
+            "pinyin_hint": "Xiāngjiāo bǐ píngguǒ piányi.",
+            "correct_answer": "香蕉比苹果便宜"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tổng cộng bao nhiêu tiền?'",
+            "pinyin_hint": "Yígòng duōshao qián?",
+            "correct_answer": "一共多少钱"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Điền lượng từ thích hợp bằng chữ Hán để hoàn thành câu: '我买一________手机。(Tôi mua một chiếc điện thoại)'",
+            "pinyin_hint": "yí gè shǒujī",
+            "correct_answer": "个"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Đôi giày này bao nhiêu tiền?'",
+            "pinyin_hint": "Zhè shuāng xié duōshao qián?",
+            "correct_answer": "这双鞋多少钱"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '我们的水果都很新鲜。'",
+            "pinyin_hint": "Wǒmen de shuǐguǒ dōu hěn xīnxiān.",
+            "correct_answer": "Trái cây của chúng tôi đều rất tươi ngon"
+        }
+    ]
+}

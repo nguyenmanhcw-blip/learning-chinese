@@ -1,0 +1,600 @@
+{
+    "lesson": 2,
+    "title": "您是王经理吗? - Ông là giám đốc Vương phải không?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "是",
+            "pinyin": "shì",
+            "vietnamese_display": "Là",
+            "accepted_keywords": [
+                "là",
+                "vâng",
+                "phải",
+                "đúng"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ",
+            "vietnamese_display": "Giám đốc, quản lý",
+            "accepted_keywords": [
+                "giám đốc",
+                "quản lý",
+                "sếp"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "吗",
+            "pinyin": "ma",
+            "vietnamese_display": "...không? (Trợ từ nghi vấn cuối câu)",
+            "accepted_keywords": [
+                "không",
+                "phải không",
+                "à",
+                "ư"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "不",
+            "pinyin": "bù",
+            "vietnamese_display": "Không (Phó từ phủ định)",
+            "accepted_keywords": [
+                "không",
+                "chẳng"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi",
+            "vietnamese_display": "Đừng khách sáo, không có gì",
+            "accepted_keywords": [
+                "đừng khách sáo",
+                "không có gì",
+                "không khách sáo"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "员工",
+            "pinyin": "yuángōng",
+            "vietnamese_display": "Nhân viên, công nhân viên",
+            "accepted_keywords": [
+                "nhân viên",
+                "công nhân viên",
+                "nhân sự"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "新员工",
+            "pinyin": "xīn yuángōng",
+            "vietnamese_display": "Nhân viên mới",
+            "accepted_keywords": [
+                "nhân viên mới",
+                "lính mới"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "老员工",
+            "pinyin": "lǎo yuángōng",
+            "vietnamese_display": "Nhân viên cũ, nhân viên kỳ cựu",
+            "accepted_keywords": [
+                "nhân viên cũ",
+                "nhân viên lâu năm",
+                "ma cũ"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "关照",
+            "pinyin": "guānzhào",
+            "vietnamese_display": "Quan tâm, chiếu cố, giúp đỡ",
+            "accepted_keywords": [
+                "quan tâm",
+                "chiếu cố",
+                "giúp đỡ",
+                "để ý"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "老师",
+            "pinyin": "lǎoshī",
+            "vietnamese_display": "Giáo viên, thầy giáo, cô giáo",
+            "accepted_keywords": [
+                "giáo viên",
+                "thầy giáo",
+                "cô giáo",
+                "thầy",
+                "cô"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "学生",
+            "pinyin": "xuéshēng",
+            "vietnamese_display": "Học sinh, sinh viên",
+            "accepted_keywords": [
+                "học sinh",
+                "sinh viên",
+                "học trò"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "校长",
+            "pinyin": "xiàozhǎng",
+            "vietnamese_display": "Hiệu trưởng",
+            "accepted_keywords": [
+                "hiệu trưởng",
+                "thầy hiệu trưởng",
+                "cô hiệu trưởng"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "医生",
+            "pinyin": "yīshēng",
+            "vietnamese_display": "Bác sĩ",
+            "accepted_keywords": [
+                "bác sĩ",
+                "thầy thuốc",
+                "bác sỹ"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "律师",
+            "pinyin": "lǜshī",
+            "vietnamese_display": "Luật sư",
+            "accepted_keywords": [
+                "luật sư",
+                "luật sỹ"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "主管",
+            "pinyin": "zhǔguǎn",
+            "vietnamese_display": "Chủ quản, trưởng bộ phận",
+            "accepted_keywords": [
+                "chủ quản",
+                "trưởng bộ phận",
+                "quản lý"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "工人",
+            "pinyin": "gōngrén",
+            "vietnamese_display": "Công nhân",
+            "accepted_keywords": [
+                "công nhân",
+                "thợ"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "助理",
+            "pinyin": "zhùlǐ",
+            "vietnamese_display": "Trợ lý",
+            "accepted_keywords": [
+                "trợ lý",
+                "trợ lí"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "新助理",
+            "pinyin": "xīn zhùlǐ",
+            "vietnamese_display": "Trợ lý mới",
+            "accepted_keywords": [
+                "trợ lý mới",
+                "trợ lí mới"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "公安",
+            "pinyin": "gōng'ān",
+            "vietnamese_display": "Công an, cảnh sát",
+            "accepted_keywords": [
+                "công an",
+                "cảnh sát"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "司机",
+            "pinyin": "sījī",
+            "vietnamese_display": "Tài xế, lái xe",
+            "accepted_keywords": [
+                "tài xế",
+                "lái xe",
+                "bác tài"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ",
+            "vietnamese_display": "Tiếng Hán, Tiếng Trung",
+            "accepted_keywords": [
+                "tiếng hán",
+                "tiếng trung",
+                "tiếng hoa"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "工作",
+            "pinyin": "gōngzuò",
+            "vietnamese_display": "Làm việc, công việc",
+            "accepted_keywords": [
+                "làm việc",
+                "công việc",
+                "việc làm",
+                "việc"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "外国",
+            "pinyin": "wàiguó",
+            "vietnamese_display": "Nước ngoài",
+            "accepted_keywords": [
+                "nước ngoài",
+                "ngoại quốc"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "选择",
+            "pinyin": "xuǎnzé",
+            "vietnamese_display": "Lựa chọn, chọn",
+            "accepted_keywords": [
+                "lựa chọn",
+                "chọn",
+                "chọn lựa"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "王经理",
+            "pinyin": "Wáng jīnglǐ",
+            "vietnamese_display": "Giám đốc Vương",
+            "accepted_keywords": [
+                "giám đốc vương",
+                "quản lý vương"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "林老师",
+            "pinyin": "Lín lǎoshī",
+            "vietnamese_display": "Thầy Lâm / Cô Lâm",
+            "accepted_keywords": [
+                "thầy lâm",
+                "cô lâm",
+                "giáo viên lâm"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "王老师",
+            "pinyin": "Wáng lǎoshī",
+            "vietnamese_display": "Thầy Vương / Cô Vương",
+            "accepted_keywords": [
+                "thầy vương",
+                "cô vương",
+                "giáo viên vương"
+            ]
+        },
+        {
+            "id": 28,
+            "hanzi": "小丽",
+            "pinyin": "Xiǎolì",
+            "vietnamese_display": "Tiểu Lệ (Tên riêng)",
+            "accepted_keywords": [
+                "tiểu lệ"
+            ]
+        },
+        {
+            "id": 29,
+            "hanzi": "小芳",
+            "pinyin": "Xiǎofāng",
+            "vietnamese_display": "Tiểu Phương (Tên riêng)",
+            "accepted_keywords": [
+                "tiểu phương"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Xin hỏi, ông có phải là giám đốc Vương không?",
+            "hanzi": "请问，您是王经理吗？",
+            "pinyin_hint": "Qǐngwèn, nín shì Wáng jīnglǐ ma?"
+        },
+        {
+            "id": 2,
+            "vietnamese": "Không, tôi không phải là giám đốc Vương.",
+            "hanzi": "不，我不是王经理。",
+            "pinyin_hint": "Bù, wǒ búshì Wáng jīnglǐ."
+        },
+        {
+            "id": 3,
+            "vietnamese": "Tôi là nhân viên, anh ấy là giám đốc Vương.",
+            "hanzi": "我是员工，他是王经理。",
+            "pinyin_hint": "Wǒ shì yuángōng, tā shì Wáng jīnglǐ."
+        },
+        {
+            "id": 4,
+            "vietnamese": "Cảm ơn anh! - Đừng khách sáo.",
+            "hanzi": "谢谢！- 不客气。",
+            "pinyin_hint": "Xièxie! - Bú kèqi."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Tôi là bác sĩ, anh ấy là giáo viên.",
+            "hanzi": "我是医生，他是老师。",
+            "pinyin_hint": "Wǒ shì yīshēng, tā shì lǎoshī."
+        },
+        {
+            "id": 6,
+            "vietnamese": "Tôi không phải là giáo viên, tôi là học sinh.",
+            "hanzi": "我不是老师，我是学生。",
+            "pinyin_hint": "Wǒ búshì lǎoshī, wǒ shì xuéshēng."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Xin hỏi, bạn có phải là trợ lý mới không?",
+            "hanzi": "请问，你是新助理吗？",
+            "pinyin_hint": "Qǐngwèn, nǐ shì xīn zhùlǐ ma?"
+        },
+        {
+            "id": 8,
+            "vietnamese": "Đúng vậy, chào bạn! Tôi tên là Tiểu Phương, tôi là trợ lý mới.",
+            "hanzi": "是，您好！我叫小芳，我是新助理。",
+            "pinyin_hint": "Shì, nǐ hǎo! Wǒ jiào Xiǎofāng, wǒ shì xīn zhùlǐ."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Chào mọi người! Tôi tên là Tiểu Lệ, tôi là trợ lý mới.",
+            "hanzi": "你们好！我叫小丽，我是新助理。",
+            "pinyin_hint": "Nǐmen hǎo! Wǒ jiào Xiǎolì, wǒ cards xīn zhùlǐ."
+        },
+        {
+            "id": 10,
+            "vietnamese": "Xin các anh chị chỉ giáo nhiều hơn! / Mong mọi người chiếu cố giúp đỡ!",
+            "hanzi": "请你们多关照！",
+            "pinyin_hint": "Qǐng nǐmen duō guānzhào!"
+        },
+        {
+            "id": 11,
+            "vietnamese": "Chúng tôi là nhân viên cũ, cô ấy là nhân viên mới.",
+            "hanzi": "我们是老员工，她是新员工。",
+            "pinyin_hint": "Wǒmen shì lǎo yuángōng, tā shì xīn yuángōng."
+        },
+        {
+            "id": 12,
+            "vietnamese": "Ông ấy có phải là hiệu trưởng không?",
+            "hanzi": "他是校长吗？",
+            "pinyin_hint": "Tā shì xiàozhǎng ma?"
+        },
+        {
+            "id": 13,
+            "vietnamese": "Không phải, ông ấy là chủ quản, ông ấy không phải hiệu trưởng.",
+            "hanzi": "不是, 他是主管，他不是校长。",
+            "pinyin_hint": "Búshì, tā shì zhǔguǎn, tā búshì xiàozhǎng."
+        },
+        {
+            "id": 14,
+            "vietnamese": "Anh ấy là công nhân, cô ấy là luật sư.",
+            "hanzi": "他是工人，她是律师。",
+            "pinyin_hint": "Tā shì gōngrén, tā shì lǜshī."
+        },
+        {
+            "id": 15,
+            "vietnamese": "Xin hỏi, ngài có phải là bác sĩ Lâm không?",
+            "hanzi": "请问，您是林医生吗？",
+            "pinyin_hint": "Qǐngwèn, nín shì Lín yīshēng ma?"
+        },
+        {
+            "id": 16,
+            "vietnamese": "Không phải, tôi là trợ lý của giám đốc Vương.",
+            "hanzi": "不是，我是王经理的助理。",
+            "pinyin_hint": "Búshì, wǒ shì Wáng jīnglǐ de zhùlǐ."
+        },
+        {
+            "id": 17,
+            "vietnamese": "Bọn họ có phải là công nhân không? - Họ không phải công nhân.",
+            "hanzi": "他们是工人吗？- 他们不是工人。",
+            "pinyin_hint": "Tāmen shì gōngrén ma? - Tāmen búshì gōngrén."
+        },
+        {
+            "id": 18,
+            "vietnamese": "Chào anh David, anh có phải là nhân viên mới không?",
+            "hanzi": "大卫你好，你是新员工吗？",
+            "pinyin_hint": "Dàwèi nǐ hǎo, nǐ shì xīn yuángōng ma?"
+        },
+        {
+            "id": 19,
+            "vietnamese": "Tôi là học sinh, cô ấy cũng là học sinh.",
+            "hanzi": "我是学生, 她也是学生。",
+            "pinyin_hint": "Wǒ shì xuéshēng, tā yě shì xuéshēng."
+        },
+        {
+            "id": 20,
+            "vietnamese": "Chào ông Lâm, xin hỏi ông là chủ quản phải không?",
+            "hanzi": "林总您好，请问您是主管吗？",
+            "pinyin_hint": "Lín zǒng nín hǎo, qǐngwèn nín shì zhǔguǎn ma?"
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 2",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Giám đốc'?",
+            "options": [
+                "员工",
+                "助理",
+                "经理",
+                "主管"
+            ],
+            "correct_answer": "经理"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của danh từ chức danh '律师' (lǜshī) là gì?",
+            "options": [
+                "Bác sĩ",
+                "Luật sư",
+                "Hiệu trưởng",
+                "Tài xế"
+            ],
+            "correct_answer": "Luật sư"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Từ '司机' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "shī jī",
+                "sī jǐ",
+                "sī jī",
+                "shī jǐ"
+            ],
+            "correct_answer": "sī jī"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Khi người khác nói '谢谢！' (Cảm ơn), bạn nên đáp lại bằng từ lịch sự nào dưới đây?",
+            "options": [
+                "请问",
+                "不客气",
+                "多关照",
+                "对"
+            ],
+            "correct_answer": "不客气"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ nào mang ý nghĩa là 'Trưởng bộ phận / Chủ quản'?",
+            "options": [
+                "主管",
+                "校长",
+                "工人",
+                "经理"
+            ],
+            "correct_answer": "主管"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Điền từ phủ định chính xác vào câu: '我________医生，我是老师。'",
+            "options": [
+                "不",
+                "叫",
+                "不是",
+                "吗"
+            ],
+            "correct_answer": "辨别 -> 不是"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành câu nghi vấn sau: '您是王经理________？'",
+            "options": [
+                "吗",
+                "不",
+                "叫",
+                "是"
+            ],
+            "correct_answer": "吗"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp: 'A: 请问，您是林老师吗？ — B: ________，我是王老师。'",
+            "options": [
+                "对",
+                "不是",
+                "是",
+                "不客气"
+            ],
+            "correct_answer": "不是"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Chọn cặp từ điền vào chỗ trống: '我叫小丽，我________新助理，他们________老员工。'",
+            "options": [
+                "叫 / 是",
+                "是 / 叫",
+                "是 / 是",
+                "不是 / 叫"
+            ],
+            "correct_answer": "是 / 是"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '新员工' (xīn yuángōng) nghĩa là gì?",
+            "options": [
+                "Công việc mới",
+                "Nhân viên cũ",
+                "Nhân viên mới",
+                "Giám đốc mới"
+            ],
+            "correct_answer": "Nhân viên mới"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Anh ấy là giám đốc Vương.'",
+            "pinyin_hint": "Tā shì Wáng jīnglǐ.",
+            "correct_answer": "他是王经理"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi không phải là bác sĩ.'",
+            "pinyin_hint": "Wǒ búshì yīshēng.",
+            "correct_answer": "我不是医生"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Bạn có phải là trợ lý mới không?'",
+            "pinyin_hint": "Nǐ sực xīn zhùlǐ ma?",
+            "correct_answer": "你是新助理吗"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Xin hỏi, ông là giám đốc Vương phải không?'",
+            "pinyin_hint": "Qǐngwèn, nín shì Wáng jīnglǐ ma?",
+            "correct_answer": "请问，您是王经理吗"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '请你们多关照！'",
+            "pinyin_hint": "Qǐng nǐmen duō guānzhào!",
+            "correct_answer": "Xin mọi người chiếu cố giúp đỡ"
+        }
+    ]
+}

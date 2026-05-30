@@ -1,0 +1,1091 @@
+{
+    "lesson": 9,
+    "title": "综合测试 - Bài kiểm tra tổng hợp toàn khóa",
+    "questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào dưới đây là đại từ nhân xưng kính trọng dùng cho người bề trên (Ngài, ông, bà)?",
+            "options": [
+                "你",
+                "您",
+                "你们",
+                "他"
+            ],
+            "correct_answer": "您"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của từ '再见' (zàijiàn) là gì?",
+            "options": [
+                "Xin chào",
+                "Cảm ơn",
+                "Tạm biệt, hẹn gặp lại",
+                "Xin hỏi"
+            ],
+            "correct_answer": "Tạm biệt, hẹn gặp lại"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Từ '老师' có phiên âm Pinyin đúng là gì?",
+            "options": [
+                "lǎoshī",
+                "lǎosī",
+                "nǎoshī",
+                "lāoshī"
+            ],
+            "correct_answer": "lǎoshī"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa của từ '什么' (shénme) là gì?",
+            "options": [
+                "Tên gọi",
+                "Ai",
+                "Cái gì, gì",
+                "Nước nào"
+            ],
+            "correct_answer": "Cái gì, gì"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Ghế Sofa'?",
+            "options": [
+                "咖啡",
+                "可乐",
+                "沙发",
+                "公司"
+            ],
+            "correct_answer": "沙发"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành hội thoại sau: 'A: 林总，您好！ — B: ________！'",
+            "options": [
+                "谢谢",
+                "再见",
+                "你们好",
+                "再见林总"
+            ],
+            "correct_answer": "你们好"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp điền vào chỗ trống: '你们叫什么________？'",
+            "options": [
+                "好",
+                "名字",
+                "老师",
+                "什么"
+            ],
+            "correct_answer": "名字"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Điền từ thích hợp: '我________王丽，他________大卫。'",
+            "options": [
+                "是 / 叫",
+                "叫 / 叫",
+                "姓 / 叫",
+                "叫 / 是"
+            ],
+            "correct_answer": "叫 / 叫"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Điền cấu trúc chính xác: '我是________。 (Tôi là người Trung Quốc)'",
+            "options": [
+                "中国人",
+                "越南人",
+                "大卫",
+                "林总"
+            ],
+            "correct_answer": "中国人"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Học sinh chào giáo viên thì nói thế nào cho đúng ngữ pháp?",
+            "options": [
+                "老师好",
+                "好老师",
+                "你好老师",
+                "你们好老师"
+            ],
+            "correct_answer": "老师好"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Tạm biệt giám đốc Lâm!'",
+            "pinyin_hint": "Lín zǒng, zàijiàn!",
+            "correct_answer": "林总再见"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Các bạn tên là gì?'",
+            "pinyin_hint": "Nǐmen jiào shénme míngzi?",
+            "correct_answer": "你们叫什么名字"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Tôi là người Trung Quốc.'",
+            "pinyin_hint": "Wǒ : Zhōngguórén.",
+            "correct_answer": "我是中国人"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Trung: 'Em chào thầy/cô ạ!'",
+            "pinyin_hint": "Lǎoshī hǎo!",
+            "correct_answer": "老师好"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch sang tiếng Việt câu sau: '林总，您好！'",
+            "pinyin_hint": "Lín zǒng, nín hǎo!",
+            "correct_answer": "Chào giám đốc Lâm"
+        },
+        {
+            "question_id": 16,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Giám đốc'?",
+            "options": [
+                "员工",
+                "助理",
+                "经理",
+                "主管"
+            ],
+            "correct_answer": "经理"
+        },
+        {
+            "question_id": 17,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của danh từ chức danh '律师' (lǜshī) là gì?",
+            "options": [
+                "Bác sĩ",
+                "Luật sư",
+                "Hiệu trưởng",
+                "Tài xế"
+            ],
+            "correct_answer": "Luật sư"
+        },
+        {
+            "question_id": 18,
+            "type": "multiple_choice",
+            "question_text": "Từ '司机' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "shī jī",
+                "sī jǐ",
+                "sī jī",
+                "shī jǐ"
+            ],
+            "correct_answer": "sī jī"
+        },
+        {
+            "question_id": 19,
+            "type": "multiple_choice",
+            "question_text": "Khi người khác nói '谢谢！' (Cảm ơn), bạn nên đáp lại bằng từ lịch sự nào dưới đây?",
+            "options": [
+                "请问",
+                "不客气",
+                "多关照",
+                "对"
+            ],
+            "correct_answer": "不客气"
+        },
+        {
+            "question_id": 20,
+            "type": "multiple_choice",
+            "question_text": "Từ nào mang ý nghĩa là 'Trưởng bộ phận / Chủ quản'?",
+            "options": [
+                "主管",
+                "校长",
+                "工人",
+                "经理"
+            ],
+            "correct_answer": "主管"
+        },
+        {
+            "question_id": 21,
+            "type": "multiple_choice",
+            "question_text": "Điền từ phủ định chính xác vào câu: '我________医生，我是老师。'",
+            "options": [
+                "不",
+                "叫",
+                "不是",
+                "吗"
+            ],
+            "correct_answer": "不是"
+        },
+        {
+            "question_id": 22,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành câu nghi vấn sau: '您is王经理________？'",
+            "options": [
+                "吗",
+                "不",
+                "叫",
+                "是"
+            ],
+            "correct_answer": "吗"
+        },
+        {
+            "question_id": 23,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp: 'A: 请问，您是林老师吗？ — B: ________，我是王老师。'",
+            "options": [
+                "对",
+                "零件 -> 不是",
+                "是",
+                "不客气"
+            ],
+            "correct_answer": "不是"
+        },
+        {
+            "question_id": 24,
+            "type": "multiple_choice",
+            "question_text": "Chọn cặp từ điền vào chỗ trống: '我叫小丽，我________新助理，他们________老员工。'",
+            "options": [
+                "叫 / 是",
+                "是 / 叫",
+                "是 / 是",
+                "不是 / 叫"
+            ],
+            "correct_answer": "是 / 是"
+        },
+        {
+            "question_id": 25,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '新员工' (xīn yuángōng) nghĩa là gì?",
+            "options": [
+                "Công việc mới",
+                "Nhân viên cũ",
+                "Nhân viên mới",
+                "Giám đốc mới"
+            ],
+            "correct_answer": "Nhân viên mới"
+        },
+        {
+            "question_id": 26,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Anh ấy là giám đốc Vương.'",
+            "pinyin_hint": "Tā : Wáng jīnglǐ.",
+            "correct_answer": "他是王经理"
+        },
+        {
+            "question_id": 27,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi không phải là bác sĩ.'",
+            "pinyin_hint": "Wǒ búshì yīshēng.",
+            "correct_answer": "我不是医生"
+        },
+        {
+            "question_id": 28,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Bạn có phải là trợ lý mới không?'",
+            "pinyin_hint": "Nǐ shì xīn zhùlǐ ma?",
+            "correct_answer": "你是新助理吗"
+        },
+        {
+            "question_id": 29,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Xin hỏi, ông là giám đốc Vương phải không?'",
+            "pinyin_hint": "Qǐngwèn, nín shì Wáng jīnglǐ ma?",
+            "correct_answer": "请问，您是王经理吗"
+        },
+        {
+            "question_id": 30,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '请你们多关照！'",
+            "pinyin_hint": "Qǐng nǐmen duō guānzhào!",
+            "correct_answer": "Xin mọi người chiếu cố giúp đỡ"
+        },
+        {
+            "question_id": 31,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Giới thiệu'?",
+            "options": [
+                "认识",
+                "欢迎",
+                "介绍",
+                "大家"
+            ],
+            "correct_answer": "介绍"
+        },
+        {
+            "question_id": 32,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ '也' (yě) là gì?",
+            "options": [
+                "Rất",
+                "Cũng",
+                "Muốn",
+                "Đều"
+            ],
+            "correct_answer": "Cũng"
+        },
+        {
+            "question_id": 33,
+            "type": "multiple_choice",
+            "question_text": "Quốc gia '韩国' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "Hánguó",
+                "Tàiguó",
+                "Fǎguó",
+                "Měiguó"
+            ],
+            "correct_answer": "Hánguó"
+        },
+        {
+            "question_id": 34,
+            "type": "multiple_choice",
+            "question_text": "Địa danh '上海' nghĩa là gì?",
+            "options": [
+                "Bắc Kinh",
+                "Thượng Hải",
+                "Hà Nội",
+                "Trung Quốc"
+            ],
+            "correct_answer": "Thượng Hải"
+        },
+        {
+            "question_id": 35,
+            "type": "multiple_choice",
+            "question_text": "Từ nào có nghĩa là 'Du học sinh'?",
+            "options": [
+                "学生",
+                "老师",
+                "留学生",
+                "大家"
+            ],
+            "correct_answer": "留学生"
+        },
+        {
+            "question_id": 36,
+            "type": "multiple_choice",
+            "question_text": "Chọn phó từ mức độ thích hợp điền vào chỗ trống: '认识你，我________高兴。'",
+            "options": [
+                "也",
+                "很",
+                "呢",
+                "从"
+            ],
+            "correct_answer": "快 -> 很"
+        },
+        {
+            "question_id": 37,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành câu nghi vấn tỉnh lược: '我是越南人，你________？'",
+            "options": [
+                "吗",
+                "呢",
+                "也",
+                "来"
+            ],
+            "correct_answer": "呢"
+        },
+        {
+            "question_id": 38,
+            "type": "multiple_choice",
+            "question_text": "Cấu trúc giới từ hành trình nào chính xác: '我________美国来。'",
+            "options": [
+                "在",
+                "去",
+                "从",
+                "到"
+            ],
+            "correct_answer": "从"
+        },
+        {
+            "question_id": 39,
+            "type": "multiple_choice",
+            "question_text": "Khi hỏi họ của người khác một cách trang trọng, câu nào đúng ngữ pháp?",
+            "options": [
+                "你贵姓？",
+                "您贵姓？",
+                "他贵姓？",
+                "大家贵姓？"
+            ],
+            "correct_answer": "您贵姓？"
+        },
+        {
+            "question_id": 40,
+            "type": "multiple_choice",
+            "question_text": "Điền cụm từ bổ ngữ thích hợp: '我来介绍________。'",
+            "options": [
+                "一下儿",
+                "什么",
+                "名字",
+                "哪 quốc"
+            ],
+            "correct_answer": "一下儿"
+        },
+        {
+            "question_id": 41,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Rất vui được quen biết bạn!'",
+            "pinyin_hint": "Hěn gāoxìng rènshi nǐ!",
+            "correct_answer": "很高兴认识nǐ"
+        },
+        {
+            "question_id": 42,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi là người Việt Nam, còn bạn thì sao?'",
+            "pinyin_hint": "Wǒ shì Yuènán rén, nǐ ne?",
+            "correct_answer": "我是越南人你呢"
+        },
+        {
+            "question_id": 43,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi đến từ nước Mỹ.'",
+            "pinyin_hint": "Wǒ cóng Měiguó lái.",
+            "correct_answer": "我 từ 美国来"
+        },
+        {
+            "question_id": 44,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Nước Mỹ hoan nghênh bạn.'",
+            "pinyin_hint": "Měiguó huānyíng nǐ.",
+            "correct_answer": "美国欢迎你"
+        },
+        {
+            "question_id": 45,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '我来介绍一下儿。'",
+            "pinyin_hint": "Wǒ lái jièshào yíxiàr.",
+            "correct_answer": "Tôi đến để giới thiệu một chút"
+        },
+        {
+            "question_id": 46,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Máy tính / Máy vi tính'?",
+            "options": [
+                "手机",
+                "电脑",
+                "礼物",
+                "电话"
+            ],
+            "correct_answer": "电脑"
+        },
+        {
+            "question_id": 47,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ/danh từ '昨天' (zuótiān) là gì?",
+            "options": [
+                "Hôm nay",
+                "Ngày mai",
+                "Hôm qua",
+                "Hôm kia"
+            ],
+            "correct_answer": "Hôm qua"
+        },
+        {
+            "question_id": 48,
+            "type": "multiple_choice",
+            "question_text": "Từ '毕业' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "bǐ yè",
+                "bì yè",
+                "bī yè",
+                "bí yè"
+            ],
+            "correct_answer": "bì yè"
+        },
+        {
+            "question_id": 49,
+            "type": "multiple_choice",
+            "question_text": "Trong tiếng Trung, khi muốn hỏi tuổi của người cùng trang lứa hoặc thanh niên, ta dùng từ nghi vấn nào?",
+            "options": [
+                "几月",
+                "多少岁",
+                "什么",
+                "哪国"
+            ],
+            "correct_answer": "多少岁"
+        },
+        {
+            "question_id": 50,
+            "type": "multiple_choice",
+            "question_text": "Số 'Vạn' (10,000) trong tiếng Trung viết bằng chữ Hán nào?",
+            "options": [
+                "百",
+                "千",
+                "万",
+                "亿"
+            ],
+            "correct_answer": "万"
+        },
+        {
+            "question_id": 51,
+            "type": "multiple_choice",
+            "question_text": "Chọn từ thích hợp điền vào kết cấu sở hữu sau: '这是老师________汉语书。'",
+            "options": [
+                "吗",
+                "的",
+                "是",
+                "几"
+            ],
+            "correct_answer": "的"
+        },
+        {
+            "question_id": 52,
+            "type": "multiple_choice",
+            "question_text": "Quy tắc nói thời gian trong tiếng Trung sắp xếp theo thứ tự nào?",
+            "options": [
+                "Từ nhỏ đến lớn (Ngày -> Tháng -> Năm)",
+                "Từ lớn đến nhỏ (Năm -> Tháng -> Ngày)",
+                "Chỉ nói Ngày và Tháng không nói Năm",
+                "Giống hoàn toàn thứ tự tiếng Việt"
+            ],
+            "correct_answer": "Từ lớn đến nhỏ (Năm -> Tháng -> Ngày)"
+        },
+        {
+            "question_id": 53,
+            "type": "multiple_choice",
+            "question_text": "Điền từ nghi vấn phù hợp để hỏi ngày tháng: '今天________月________号？'",
+            "options": [
+                "多少 / 多少",
+                "几 / 几",
+                "什么 / 什么",
+                "几 / 多少"
+            ],
+            "correct_answer": "几 / 几"
+        },
+        {
+            "question_id": 54,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '生日快乐' (shēngrì kuàilè) dùng trong ngữ cảnh nào?",
+            "options": [
+                "Chào hỏi lần đầu gặp mặt",
+                "Chúc mừng sinh nhật",
+                "Chào tạm biệt ra về",
+                "Chúc mừng tốt nghiệp ra trường"
+            ],
+            "correct_answer": "Chúc mừng sinh nhật"
+        },
+        {
+            "question_id": 55,
+            "type": "multiple_choice",
+            "question_text": "Dịch cụm từ 'Số điện thoại của cô ấy' sang tiếng Trung sao cho đúng ngữ pháp định ngữ?",
+            "options": [
+                "她的手机号码",
+                "手机号码tā",
+                "她的手机",
+                "幕 -> 她的手机号码"
+            ],
+            "correct_answer": "她的手机号码"
+        },
+        {
+            "question_id": 56,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Hôm nay ngày 12 tháng 11.'",
+            "pinyin_hint": "Jīntiān shíyī yuè shí'èr hào.",
+            "correct_answer": "今天十一月十二号"
+        },
+        {
+            "question_id": 57,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Năm nay tôi 25 tuổi.'",
+            "pinyin_hint": "Wǒ : 二十五 suì。",
+            "correct_answer": "我今年二十五岁"
+        },
+        {
+            "question_id": 58,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Đó không phải là máy tính của tôi.'",
+            "pinyin_hint": "Nà búshì wǒ de diànnǎo.",
+            "correct_answer": "那不是我的电脑"
+        },
+        {
+            "question_id": 59,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Số điện thoại di động của bạn là bao nhiêu?'",
+            "pinyin_hint": "Nǐ de shǒujī hàomǎ shì duōshao?",
+            "correct_answer": "你的手机号码是多少"
+        },
+        {
+            "question_id": 60,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '越南国庆节是九月二号。'",
+            "pinyin_hint": "Yuènán Guóqìng jié shì jiǔ yuè èr hào.",
+            "correct_answer": "Quốc khánh Việt Nam là ngày mùng 2 tháng 9"
+        },
+        {
+            "question_id": 61,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Khu công nghiệp'?",
+            "options": [
+                "办公楼",
+                "工业区",
+                "宿舍",
+                "厂房"
+            ],
+            "correct_answer": "工业区"
+        },
+        {
+            "question_id": 62,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phương vị từ '旁边' (pángbiān) là gì?",
+            "options": [
+                "Bên trên",
+                "Bên dưới",
+                "Bên cạnh",
+                "Đối diện"
+            ],
+            "correct_answer": "Bên cạnh"
+        },
+        {
+            "question_id": 63,
+            "type": "multiple_choice",
+            "question_text": "Từ '卫生间' (nhà vệ sinh) có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "wèishēngjiān",
+                "wèishēnjiān",
+                "wèisēngjiān",
+                "wèishèngjiān"
+            ],
+            "correct_answer": "wèishēngjiān"
+        },
+        {
+            "question_id": 64,
+            "type": "multiple_choice",
+            "question_text": "Phương vị từ nào biểu thị vị trí 'Phía sau'?",
+            "options": [
+                "前",
+                "后",
+                "左",
+                "右"
+            ],
+            "correct_answer": "后"
+        },
+        {
+            "question_id": 65,
+            "type": "multiple_choice",
+            "question_text": "Từ nào mang ý nghĩa là 'Nhà ăn / Căng tin' trong nhà máy?",
+            "options": [
+                "仓库",
+                "车棚",
+                "厂房",
+                "食堂"
+            ],
+            "correct_answer": "食堂"
+        },
+        {
+            "question_id": 66,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc ngữ pháp định vị nơi chốn: 'Chủ ngữ + ________ + Địa điểm + Động từ'",
+            "options": [
+                "是",
+                "的",
+                "在",
+                "吗"
+            ],
+            "correct_answer": "在"
+        },
+        {
+            "question_id": 67,
+            "type": "multiple_choice",
+            "question_text": "Khi phương vị từ làm trung tâm ngữ kết hợp với danh từ, vị trí nào đúng quy tắc tiếng Trung: 'Bên cạnh trường học'?",
+            "options": [
+                "旁边学校",
+                "学校的旁边",
+                "学校旁边的",
+                "旁边学校的"
+            ],
+            "correct_answer": "学校的旁边"
+        },
+        {
+            "question_id": 68,
+            "type": "multiple_choice",
+            "question_text": "Chọn phó từ thích hợp điền vào câu phủ định mức độ nhẹ: 'Dạo này tôi không bận lắm' -> '我最近工作________忙。'",
+            "options": [
+                "不太",
+                "太",
+                "不",
+                "很"
+            ],
+            "correct_answer": "不太"
+        },
+        {
+            "question_id": 99,
+            "type": "multiple_choice",
+            "question_text": "Tìm từ nghi vấn địa điểm thích hợp điền vào câu: '你最近在________工作？'",
+            "options": [
+                "什么",
+                "多少",
+                "哪里",
+                "几"
+            ],
+            "correct_answer": "哪里"
+        },
+        {
+            "question_id": 70,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ '好久不见' (hǎojiǔ bújiàn) dịch sang tiếng Việt nghĩa là gì?",
+            "options": [
+                "Rất vui được gặp",
+                "Tạm biệt hẹn gặp lại",
+                "Đã lâu không gặp",
+                "Dạo này khỏe không"
+            ],
+            "correct_answer": "Đã lâu không gặp"
+        },
+        {
+            "question_id": 71,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '最近 / 你 / 忙吗 / 工作？'",
+            "pinyin_hint": "Nǐ zuìjìn gōngzuò máng ma?",
+            "correct_answer": "你最近工作忙吗"
+        },
+        {
+            "question_id": 72,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi làm việc ở khu công nghiệp.'",
+            "pinyin_hint": "Wǒ zài gōngyèqū gōngzuò.",
+            "correct_answer": "我在工业区工作"
+        },
+        {
+            "question_id": 73,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Điện thoại của tôi ở trên bàn.'",
+            "pinyin_hint": "Wǒ de shǒujī zài zhuōzi shàng.",
+            "correct_answer": "我的手机在桌子上"
+        },
+        {
+            "question_id": 74,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '后面 / 生产楼的 / 车棚 / 是 / 吗？'",
+            "pinyin_hint": "Chēpéng : hòumian ma?",
+            "correct_answer": "车棚是生产楼的后面吗"
+        },
+        {
+            "question_id": 75,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '他在外面。'",
+            "pinyin_hint": "Tā zài wàimian.",
+            "correct_answer": "Anh ấy ở bên ngoài"
+        },
+        {
+            "question_id": 76,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây mang ý nghĩa là 'Trả lại tiền thừa / Thối tiền' trong giao dịch?",
+            "options": [
+                "买",
+                "收",
+                "找",
+                "给"
+            ],
+            "correct_answer": "找"
+        },
+        {
+            "question_id": 77,
+            "type": "multiple_choice",
+            "question_text": "Đơn vị đo lường trọng lượng '斤' (jīn) của Trung Quốc bằng bao nhiêu kg thực tế?",
+            "options": [
+                "1 kg",
+                "0.5 kg",
+                "2 kg",
+                "1.5 kg"
+            ],
+            "correct_answer": "0.5 kg"
+        },
+        {
+            "question_id": 78,
+            "type": "multiple_choice",
+            "question_text": "Lượng từ dùng cho các vật dài và mềm như 'Cái quần' (裤子) hay 'Con sông' là từ nào?",
+            "options": [
+                "张",
+                "条",
+                "把",
+                "件"
+            ],
+            "correct_answer": "条"
+        },
+        {
+            "question_id": 79,
+            "type": "multiple_choice",
+            "question_text": "Lượng từ dùng riêng cho 'Xe cộ' (Xe máy, ô tô, xe đạp) viết là gì?",
+            "options": [
+                "本",
+                "辆",
+                "双",
+                "个"
+            ],
+            "correct_answer": "辆"
+        },
+        {
+            "question_id": 80,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ chỉ tổng số tiền quyết toán '一共' (yígòng) nghĩa là gì?",
+            "options": [
+                "Không cần",
+                "Cái khác",
+                "Tổng cộng",
+                "Đắt quá"
+            ],
+            "correct_answer": "Tổng cộng"
+        },
+        {
+            "question_id": 81,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc câu so sánh hơn chính xác trong tiếng Trung: 'Cà phê đắt hơn Trà'?",
+            "options": [
+                "咖啡茶比贵",
+                "咖啡比茶贵",
+                "茶比咖啡贵",
+                "咖啡贵比茶"
+            ],
+            "correct_answer": "咖啡比茶贵"
+        },
+        {
+            "question_id": 82,
+            "type": "multiple_choice",
+            "question_text": "Điền từ thích hợp vào câu so sánh không bằng: '苹果________西瓜大。 (Táo không to bằng dưa hấu)'",
+            "options": [
+                "比",
+                "没有",
+                "不",
+                "一共"
+            ],
+            "correct_answer": "没有"
+        },
+        {
+            "question_id": 83,
+            "type": "multiple_choice",
+            "question_text": "Chọn lượng từ thích hợp điền vào chỗ trống: '我有两________衣服 và 三________书。'",
+            "options": [
+                "件 / 本",
+                "条 / 张",
+                "把 / 辆",
+                "双 / 个"
+            ],
+            "correct_answer": "件 / 本"
+        },
+        {
+            "question_id": 84,
+            "type": "multiple_choice",
+            "question_text": "Khi người bán hỏi '还要别的吗？' (Còn muốn mua cái khác không?), nếu không cần nữa bạn trả lời ra sao?",
+            "options": [
+                "谢谢",
+                "不用了",
+                "一共",
+                "便宜"
+            ],
+            "correct_answer": "不用了"
+        },
+        {
+            "question_id": 85,
+            "type": "multiple_choice",
+            "question_text": "Cách đọc số tiền '13块5毛' (Mười ba đồng năm hào) tương ứng với số thập phân nào dưới đây?",
+            "options": [
+                "135元",
+                "13.05元",
+                "13.5元",
+                "1.35元"
+            ],
+            "correct_answer": "13.5元"
+        },
+        {
+            "question_id": 86,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung bám sát cấu trúc so sánh hơn: 'Chuối rẻ hơn táo.'",
+            "pinyin_hint": "Xiāngjiāo bǐ píngguǒ piányi.",
+            "correct_answer": "香蕉比苹果便宜"
+        },
+        {
+            "question_id": 87,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tổng cộng bao nhiêu tiền?'",
+            "pinyin_hint": "Yígòng duōshao qián?",
+            "correct_answer": "一共多少钱"
+        },
+        {
+            "question_id": 88,
+            "type": "typing",
+            "question_text": "Điền lượng từ thích hợp bằng chữ Hán để hoàn thành câu: '我买一________手机。(Tôi mua một chiếc điện thoại)'",
+            "pinyin_hint": "yí gè shǒujī",
+            "correct_answer": "个"
+        },
+        {
+            "question_id": 89,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Đôi giày này bao nhiêu tiền?'",
+            "pinyin_hint": "Zhè shuāng xié duōshao qián?",
+            "correct_answer": "这双鞋多少钱"
+        },
+        {
+            "question_id": 90,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '我们的水果都很新鲜。'",
+            "pinyin_hint": "Wǒmen de shuǐguǒ dōu hěn xīnxiān.",
+            "correct_answer": "Trái cây của chúng tôi đều rất tươi ngon"
+        },
+        {
+            "question_id": 91,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây biểu thị thời lượng 'Tiếng đồng hồ / Giờ đồng hồ'?",
+            "options": [
+                "点",
+                "分钟",
+                "小时",
+                "刻"
+            ],
+            "correct_answer": "小时"
+        },
+        {
+            "question_id": 92,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ '常' (cháng) là gì?",
+            "options": [
+                "Cũng",
+                "Rất",
+                "Thường, thường xuyên",
+                "Bắt đầu"
+            ],
+            "correct_answer": "Thường, thường xuyên"
+        },
+        {
+            "question_id": 93,
+            "type": "multiple_choice",
+            "question_text": "Giờ kém trong tiếng Trung sử dụng chữ Hán nào để biểu đạt?",
+            "options": [
+                "半",
+                "差",
+                "刻",
+                "点"
+            ],
+            "correct_answer": "差"
+        },
+        {
+            "question_id": 94,
+            "type": "multiple_choice",
+            "question_text": "Cụm từ chỉ hành động 'Đổi ca / Xoay ca' trong nhà máy sản xuất là gì?",
+            "options": [
+                "上班",
+                "下班",
+                "倒班",
+                "休息"
+            ],
+            "correct_answer": "倒班"
+        },
+        {
+            "question_id": 95,
+            "type": "multiple_choice",
+            "question_text": "Từ '星期四' (xīngqīsì) có nghĩa là thứ mấy trong tuần?",
+            "options": [
+                "Thứ ba",
+                "Thứ tư",
+                "Thứ năm",
+                "Thứ sáu"
+            ],
+            "correct_answer": "Thứ năm"
+        },
+        {
+            "question_id": 96,
+            "type": "multiple_choice",
+            "question_text": "Cách biểu đạt thời gian nào chính xác cho mốc: '8 giờ 15 phút sáng'?",
+            "options": [
+                "早上八点一刻",
+                "八点一刻早上",
+                "上午八点半",
+                "早上八点十分"
+            ],
+            "correct_answer": "早上八点一刻"
+        },
+        {
+            "question_id": 97,
+            "type": "multiple_choice",
+            "question_text": "Điền liên từ thích hợp vào câu khẳng định lựa chọn: '我周末常在家看书________看电视。'",
+            "options": [
+                "吗",
+                "或者",
+                "还是",
+                "的"
+            ],
+            "correct_answer": "或者"
+        },
+        {
+            "question_id": 98,
+            "type": "multiple_choice",
+            "question_text": "Sắp xếp cấu trúc hỏi khoảng thời gian thực hiện hành động: 'Động từ + ________?'",
+            "options": [
+                "几点",
+                "什么",
+                "多长时间",
+                "多少"
+            ],
+            "correct_answer": "多长时间"
+        },
+        {
+            "question_id": 99,
+            "type": "multiple_choice",
+            "question_text": "Mốc giờ '差五分七点' (Chà wǔ fēn qī diǎn) tương ứng với giờ điện tử nào dưới đây?",
+            "options": [
+                "07:05",
+                "06:55",
+                "07:55",
+                "05:07"
+            ],
+            "correct_answer": "06:55"
+        },
+        {
+            "question_id": 100,
+            "type": "multiple_choice",
+            "question_text": "Phòng ban phụ trách tuyển dụng, tính công lương '人事部' dịch sang tiếng Việt là gì?",
+            "options": [
+                "Bộ phận sản xuất",
+                "Bộ phận chất lượng",
+                "Bộ phận nhân sự",
+                "Bộ phận nhà kho"
+            ],
+            "correct_answer": "Bộ phận nhân sự"
+        },
+        {
+            "question_id": 101,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '十二点 / 吃饭 / 我每天 / 中午 / 半'",
+            "pinyin_hint": "Wǒ : zhōngwǔ shí'èr diǎn bàn chīfàn.",
+            "correct_answer": "我每天中午十二点半吃饭"
+        },
+        {
+            "question_id": 102,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Bây giờ là mấy giờ?'",
+            "pinyin_hint": "Xiànzài jǐ diǎn?",
+            "correct_answer": "现在几点"
+        },
+        {
+            "question_id": 103,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi làm việc 8 tiếng một ngày.'",
+            "pinyin_hint": "Wǒ měitiān gōngzuò bā gè xiǎoshí.",
+            "correct_answer": "我每天工作八个小时"
+        },
+        {
+            "question_id": 104,
+            "type": "typing",
+            "question_text": "Sắp xếp các từ sau thành câu hoàn chỉnh chữ Hán: '一刻 / 十一点 / 睡觉 / 他每天 / 晚上'",
+            "pinyin_hint": "Tā měitiān wǎnshang shíyī diǎn yíkè shuìjiào.",
+            "correct_answer": "幕 -> 他每天晚上十一点一刻睡觉"
+        },
+        {
+            "question_id": 105,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '从你家到公司要多长时间？'",
+            "pinyin_hint": "Cóng nǐ jiā dào gōngsī yào duōcháng shíjiān?",
+            "correct_answer": "Từ nhà bạn đến công ty mất bao lâu"
+        }
+    ]
+}

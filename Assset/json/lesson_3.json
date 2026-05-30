@@ -1,0 +1,515 @@
+{
+    "lesson": 3,
+    "title": "你是哪国人? - Bạn là người nước nào?",
+    "================ PHẦN 1: TỪ MỚI (VOCABULARY) ================": "Dùng cho Flashcard và nhập liệu gõ Tiếng Việt",
+    "vocabulary": [
+        {
+            "id": 1,
+            "hanzi": "来",
+            "pinyin": "lái",
+            "vietnamese_display": "Đến, lại (Động từ / thành phần biểu thị ý chủ động làm gì đó)",
+            "accepted_keywords": [
+                "đến",
+                "lại",
+                "qua",
+                "tới"
+            ]
+        },
+        {
+            "id": 2,
+            "hanzi": "介绍",
+            "pinyin": "jièshào",
+            "vietnamese_display": "Giới thiệu",
+            "accepted_keywords": [
+                "giới thiệu"
+            ]
+        },
+        {
+            "id": 3,
+            "hanzi": "一下儿",
+            "pinyin": "yíxiàr",
+            "vietnamese_display": "Một chút, một lát, một tí",
+            "accepted_keywords": [
+                "một chút",
+                "một lát",
+                "một tí",
+                "qua"
+            ]
+        },
+        {
+            "id": 4,
+            "hanzi": "认识",
+            "pinyin": "rènshi",
+            "vietnamese_display": "Quen, quen biết, biết",
+            "accepted_keywords": [
+                "quen",
+                "quen biết",
+                "biết"
+            ]
+        },
+        {
+            "id": 5,
+            "hanzi": "姓",
+            "pinyin": "xìng",
+            "vietnamese_display": "Họ, mang họ",
+            "accepted_keywords": [
+                "họ",
+                "mang họ",
+                "tên họ"
+            ]
+        },
+        {
+            "id": 6,
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "vietnamese_display": "Rất",
+            "accepted_keywords": [
+                "rất"
+            ]
+        },
+        {
+            "id": 7,
+            "hanzi": "也",
+            "pinyin": "yě",
+            "vietnamese_display": "Cũng",
+            "accepted_keywords": [
+                "cũng"
+            ]
+        },
+        {
+            "id": 8,
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng",
+            "vietnamese_display": "Vui, vui mừng, phấn khởi",
+            "accepted_keywords": [
+                "vui",
+                "vui mừng",
+                "phấn khởi",
+                "hân hạnh"
+            ]
+        },
+        {
+            "id": 9,
+            "hanzi": "呢",
+            "pinyin": "ne",
+            "vietnamese_display": "Thế còn...?, nhé, cơ (Trợ từ cuối câu nghi vấn tỉnh lược)",
+            "accepted_keywords": [
+                "thế còn",
+                "còn",
+                "thì sao"
+            ]
+        },
+        {
+            "id": 10,
+            "hanzi": "想",
+            "pinyin": "xiǎng",
+            "vietnamese_display": "Muốn, nghĩ, nhớ",
+            "accepted_keywords": [
+                "muốn",
+                "nghĩ",
+                "nhớ"
+            ]
+        },
+        {
+            "id": 11,
+            "hanzi": "玩",
+            "pinyin": "wán",
+            "vietnamese_display": "Chơi, đi chơi, du ngoạn",
+            "accepted_keywords": [
+                "chơi",
+                "đi chơi",
+                "du lịch",
+                "vui chơi"
+            ]
+        },
+        {
+            "id": 12,
+            "hanzi": "哪国",
+            "pinyin": "nǎ guó",
+            "vietnamese_display": "Nước nào",
+            "accepted_keywords": [
+                "nước nào",
+                "quốc gia nào"
+            ]
+        },
+        {
+            "id": 13,
+            "hanzi": "从",
+            "pinyin": "cóng",
+            "vietnamese_display": "Từ (Giới từ chỉ nơi chốn khởi hành)",
+            "accepted_keywords": [
+                "từ"
+            ]
+        },
+        {
+            "id": 14,
+            "hanzi": "欢迎",
+            "pinyin": "huānyíng",
+            "vietnamese_display": "Hoan nghênh, chào đón",
+            "accepted_keywords": [
+                "hoan nghênh",
+                "chào đón",
+                "welcome"
+            ]
+        },
+        {
+            "id": 15,
+            "hanzi": "美国",
+            "pinyin": "Měiguó",
+            "vietnamese_display": "Nước Mỹ, Hoa Kỳ",
+            "accepted_keywords": [
+                "mỹ",
+                "nước mỹ",
+                "hoa kỳ"
+            ]
+        },
+        {
+            "id": 16,
+            "hanzi": "越南",
+            "pinyin": "Yuènán",
+            "vietnamese_display": "Việt Nam",
+            "accepted_keywords": [
+                "việt nam",
+                "vn"
+            ]
+        },
+        {
+            "id": 17,
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó",
+            "vietnamese_display": "Trung Quốc",
+            "accepted_keywords": [
+                "trung quốc",
+                "trung hoa"
+            ]
+        },
+        {
+            "id": 18,
+            "hanzi": "泰国",
+            "pinyin": "Tàiguó",
+            "vietnamese_display": "Thái Lan",
+            "accepted_keywords": [
+                "thái lan",
+                "thái"
+            ]
+        },
+        {
+            "id": 19,
+            "hanzi": "法国",
+            "pinyin": "Fǎguó",
+            "vietnamese_display": "Nước Pháp",
+            "accepted_keywords": [
+                "pháp",
+                "nước pháp"
+            ]
+        },
+        {
+            "id": 20,
+            "hanzi": "日本",
+            "pinyin": "Rìběn",
+            "vietnamese_display": "Nhật Bản",
+            "accepted_keywords": [
+                "nhật bản",
+                "nhật"
+            ]
+        },
+        {
+            "id": 21,
+            "hanzi": "韩国",
+            "pinyin": "Hánguó",
+            "vietnamese_display": "Hàn Quốc",
+            "accepted_keywords": [
+                "hàn quốc",
+                "hàn"
+            ]
+        },
+        {
+            "id": 22,
+            "hanzi": "北京",
+            "pinyin": "Běijīng",
+            "vietnamese_display": "Bắc Kinh",
+            "accepted_keywords": [
+                "bắc kinh"
+            ]
+        },
+        {
+            "id": 23,
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi",
+            "vietnamese_display": "Thượng Hải",
+            "accepted_keywords": [
+                "thượng hải"
+            ]
+        },
+        {
+            "id": 24,
+            "hanzi": "河内",
+            "pinyin": "Hé'nèi",
+            "vietnamese_display": "Hà Nội",
+            "accepted_keywords": [
+                "hà nội"
+            ]
+        },
+        {
+            "id": 25,
+            "hanzi": "留学生",
+            "pinyin": "liúxuéshēng",
+            "vietnamese_display": "Du học sinh, lưu học sinh",
+            "accepted_keywords": [
+                "du học sinh",
+                "lưu học sinh"
+            ]
+        },
+        {
+            "id": 26,
+            "hanzi": "大家",
+            "pinyin": "dàjiā",
+            "vietnamese_display": "Mọi người, cả nhà",
+            "accepted_keywords": [
+                "mọi người",
+                "cả nhà",
+                "tất cả mọi người"
+            ]
+        },
+        {
+            "id": 27,
+            "hanzi": "阮文安",
+            "pinyin": "Ruǎn Wén'ān",
+            "vietnamese_display": "阮文安 (Tên riêng: Nguyễn Văn An)",
+            "accepted_keywords": [
+                "nguyễn văn an"
+            ]
+        },
+        {
+            "id": 28,
+            "hanzi": "李",
+            "pinyin": "Lǐ",
+            "vietnamese_display": "Lý (Họ người)",
+            "accepted_keywords": [
+                "lý",
+                "họ lý"
+            ]
+        }
+    ],
+    "================ PHẦN 2: LUYỆN VIẾT CÂU (SENTENCES) ================": "Dùng cho giao diện luyện dịch gõ chữ Hán qua Gemini API",
+    "sentences": [
+        {
+            "id": 1,
+            "vietnamese": "Tôi đến để giới thiệu một chút.",
+            "hanzi": "我来介绍一下儿。",
+            "pinyin_hint": "Wǒ lái jièshào yíxiàr."
+        },
+        {
+            "id": 2,
+            "vietnamese": "Anh ấy họ Nguyễn, tên là Nguyễn Văn An.",
+            "hanzi": "他姓阮，叫阮文安。",
+            "pinyin_hint": "Tā xìng Ruǎn, jiào Ruǎn Wén'ān."
+        },
+        {
+            "id": 3,
+            "vietnamese": "Tôi là người Việt Nam, còn bạn thì sao?",
+            "hanzi": "我是越南人，你呢？",
+            "pinyin_hint": "Wǒ shì Yuènán rén, nǐ ne?"
+        },
+        {
+            "id": 4,
+            "vietnamese": "Tôi đến từ nước Mỹ.",
+            "hanzi": "我从美国来。",
+            "pinyin_hint": "Wǒ cóng Měiguó lái."
+        },
+        {
+            "id": 5,
+            "vietnamese": "Rất vui được quen biết bạn!",
+            "hanzi": "很高兴认识你！",
+            "pinyin_hint": "Hěn gāoxìng rènshi nǐ!"
+        },
+        {
+            "id": 6,
+            "vietnamese": "Quen biết bạn tôi cũng rất vui.",
+            "hanzi": "认识你我也很高兴。",
+            "pinyin_hint": "Rènshi nǐ wǒ yě hěn gāoxìng."
+        },
+        {
+            "id": 7,
+            "vietnamese": "Bạn muốn đi Mỹ chơi không?",
+            "hanzi": "你想去美国玩 ma？",
+            "pinyin_hint": "Nǐ xiǎng qù Měiguó wán ma?"
+        },
+        {
+            "id": 8,
+            "vietnamese": "Nước Mỹ hoan nghênh bạn.",
+            "hanzi": "美国欢迎你。",
+            "pinyin_hint": "Měiguó huānyíng nǐ."
+        },
+        {
+            "id": 9,
+            "vietnamese": "Chào mọi người. Mình xin giới thiệu một chút. Mình họ Lý.",
+            "hanzi": "大家好！我来介绍一下儿，我姓李。",
+            "pinyin_hint": "Dàjiā hǎo! Wǒ lái jièshào yíxiàr, wǒ xìng Lǐ."
+        },
+        {
+            "id": 10,
+            "vietnamese": "Tôi là du học sinh, tôi rất thích học tiếng Trung.",
+            "hanzi": "我是留学生，我很喜欢学习汉语。",
+            "pinyin_hint": "Wǒ shì liúxuéshēng, wǒ hěn xǐhuan xuéxí Hànyǔ."
+        }
+    ],
+    "================ PHẦN 3: BÀI KIỂM TRA (TEST QUESTIONS) ================": "Bộ 15 câu hỏi trắc nghiệm & điền khuyết bám sát Bài 3",
+    "test_questions": [
+        {
+            "question_id": 1,
+            "type": "multiple_choice",
+            "question_text": "Từ nào sau đây có nghĩa là 'Giới thiệu'?",
+            "options": [
+                "认识",
+                "欢迎",
+                "介绍",
+                "大家"
+            ],
+            "correct_answer": "介绍"
+        },
+        {
+            "question_id": 2,
+            "type": "multiple_choice",
+            "question_text": "Nghĩa tiếng Việt của phó từ '也' (yě) là gì?",
+            "options": [
+                "Rất",
+                "Cũng",
+                "Muốn",
+                "Đều"
+            ],
+            "correct_answer": "Cũng"
+        },
+        {
+            "question_id": 3,
+            "type": "multiple_choice",
+            "question_text": "Quốc gia '韩国' có phiên âm Pinyin chính xác là gì?",
+            "options": [
+                "Hánguó",
+                "Tàiguó",
+                "Fǎguó",
+                "Měiguó"
+            ],
+            "correct_answer": "Hánguó"
+        },
+        {
+            "question_id": 4,
+            "type": "multiple_choice",
+            "question_text": "Địa danh '上海' nghĩa là gì?",
+            "options": [
+                "Bắc Kinh",
+                "Thượng Hải",
+                "Hà Nội",
+                "Trung Quốc"
+            ],
+            "correct_answer": "Thượng Hải"
+        },
+        {
+            "question_id": 5,
+            "type": "multiple_choice",
+            "question_text": "Từ nào có nghĩa là 'Du học sinh'?",
+            "options": [
+                "学生",
+                "老师",
+                "留学生",
+                "大家"
+            ],
+            "correct_answer": "留学生"
+        },
+        {
+            "question_id": 6,
+            "type": "multiple_choice",
+            "question_text": "Chọn phó từ mức độ thích hợp điền vào chỗ trống: '认识你，我________高兴。'",
+            "options": [
+                "也",
+                "很",
+                "呢",
+                "从"
+            ],
+            "correct_answer": "很"
+        },
+        {
+            "question_id": 7,
+            "type": "multiple_choice",
+            "question_text": "Hoàn thành câu nghi vấn tỉnh lược: '我是越南人，你________？'",
+            "options": [
+                "吗",
+                "呢",
+                "也",
+                "来"
+            ],
+            "correct_answer": "呢"
+        },
+        {
+            "question_id": 8,
+            "type": "multiple_choice",
+            "question_text": "Cấu trúc giới từ hành trình nào chính xác: '我________美国来。'",
+            "options": [
+                "在",
+                "去",
+                "从",
+                "到"
+            ],
+            "correct_answer": "从"
+        },
+        {
+            "question_id": 9,
+            "type": "multiple_choice",
+            "question_text": "Khi hỏi họ của người khác một cách trang trọng, câu nào đúng ngữ pháp?",
+            "options": [
+                "你贵姓？",
+                "您贵姓？",
+                "他贵姓？",
+                "大家贵姓？"
+            ],
+            "correct_answer": "您贵姓？"
+        },
+        {
+            "question_id": 10,
+            "type": "multiple_choice",
+            "question_text": "Điền cụm từ bổ ngữ thích hợp: '我来介绍________。'",
+            "options": [
+                "一下儿",
+                "什么",
+                "名字",
+                "哪国"
+            ],
+            "correct_answer": "一下儿"
+        },
+        {
+            "question_id": 11,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Rất vui được quen biết bạn!'",
+            "pinyin_hint": "Hěn gāoxìng rènshi nǐ!",
+            "correct_answer": "很高兴认识你"
+        },
+        {
+            "question_id": 12,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi là người Việt Nam, còn bạn thì sao?'",
+            "pinyin_hint": "Wǒ shì Yuènán rén, nǐ ne?",
+            "correct_answer": "我是越南人你呢"
+        },
+        {
+            "question_id": 13,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Tôi đến từ nước Mỹ.'",
+            "pinyin_hint": "Wǒ cóng Měiguó lái.",
+            "correct_answer": "我从美国来"
+        },
+        {
+            "question_id": 14,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Trung: 'Nước Mỹ hoan nghênh bạn.'",
+            "pinyin_hint": "Měiguó huānyíng nǐ.",
+            "correct_answer": "美国欢迎你"
+        },
+        {
+            "question_id": 15,
+            "type": "typing",
+            "question_text": "Dịch câu sau sang tiếng Việt: '我来介绍一下儿。'",
+            "pinyin_hint": "Wǒ lái jièshào yíxiàr.",
+            "correct_answer": "Tôi lại giới thiệu một chút"
+        }
+    ]
+}

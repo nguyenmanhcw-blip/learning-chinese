@@ -39,6 +39,7 @@ dependencies:
   google_generative_ai: ^0.4.7
   confetti: ^0.8.0
   flutter_tts: ^4.2.5
+  http: ^1.6.0
 
 dev_dependencies:
   flutter_test:
